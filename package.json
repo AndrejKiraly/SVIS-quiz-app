@@ -1,0 +1,11 @@
+{
+  "name": "svis-quiz-app",
+  "version": "1.0.0",
+  "description": "Quiz application with questions from CSV",
+  "scripts": {
+    "convert": "node scripts/csv-to-json.js"
+  },
+  "keywords": ["quiz", "education"],
+  "author": "",
+  "license": "ISC"
+}
