@@ -89,11 +89,9 @@
   {
     "question": "Ktoré z nasledujúcich patria medzi problémy spojené s učením umelej inteligencie (ML/AI)",
     "options": [
-      "a) Určenie príčiny a následku",
-      "b) Overlearning",
-      "c) Nekonečná pamäť a kapacita spracovania",
-      "d) Moral dilemma",
-      "e) Nedostupnosť pravidiel"
+      "a) Určenie príčiny a následku ,",
+      "b) Overlearning,",
+      "c) Nekonečná pamäť a kapacita spracovania ,d) Moral dilemma, e) Nedostupnosť pravidiel"
     ],
     "correctAnswer": "a), b), d)",
     "isMultipleChoice": true
@@ -112,16 +110,19 @@
   {
     "question": "Ako sa nazýva problém, keď AI modely generujú nepravdivé alebo zavádzajúce informácie, ktoré prezentujú ako fakty?",
     "options": [
-      "a) Overlearning b) Hallucinations c) Training data poisoning d) Moral dilema"
+      "a) Overlearning",
+      "b) Hallucinations",
+      "c) Training data poisoning",
+      "d) Moral dilema"
     ],
-    "correctAnswer": "b), b)",
+    "correctAnswer": "b)",
     "isMultipleChoice": true
   },
   {
     "question": "Čo znamená skratka AI ?",
     "options": [
-      "a)Analog Input",
-      "b)Apple Intelligence",
+      "a)Analog Input,",
+      "b)Apple Intelligence,",
       "c)Artificial Intelligence"
     ],
     "correctAnswer": "c)",
@@ -185,7 +186,10 @@
   {
     "question": "Ktoý LLM model najmenej odpovedá nepravdivo?",
     "options": [
-      "a)ChatGPT b)Mistral c)Grok d)Claude )Gemini"
+      "a)ChatGPT",
+      "b)Mistral",
+      "c)Grok",
+      "d)Claude e)Gemini"
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": true
@@ -227,7 +231,10 @@
   {
     "question": "Vyberte správnu možnosť: Odpovede ktorého modelu obsahujú najvyššie % nepravdivých informácií (pre August 2025)?",
     "options": [
-      "A) Perplexity B) ChatGPT C) Inflection D) Copilot"
+      "A) Perplexity",
+      "B) ChatGPT",
+      "C) Inflection",
+      "D) Copilot"
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -386,9 +393,9 @@
   {
     "question": "Ktorá z nasledujúcich odpovedí na otázku z pohovoru ‚Aký nástupný plat si predstavujete?‘ je najvhodnejšia na dosiahnutie čo najvyššieho platu, ak je v inzeráte uvedený nástupný plat 1 800 €?",
     "options": [
-      "a) 1900€",
-      "b) 2000€",
-      "c) 1900€ až 2300€",
+      "a) 1900€,",
+      "b) 2000€,",
+      "c) 1900€ až 2300€,",
       "d) 2300€"
     ],
     "correctAnswer": "c)",
@@ -420,7 +427,10 @@
   {
     "question": "Kto vytvoril teóriu psychologických typov v roku 1923?",
     "options": [
-      "A).Sigmunt Freud B). Carl Jung C)Abraham Maslow D) Isabel Briggs"
+      "A).Sigmunt Freud",
+      "B). Carl Jung",
+      "C)Abraham Maslow",
+      "D) Isabel Briggs"
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -428,9 +438,9 @@
   {
     "question": "Ktoré vlastnosti sú typické pre zmyslový (Sensing) a intuitívny (Intuition) typ osobnosti podľa MBTI?",
     "options": [
-      "a) Praktickosť",
-      "b) Poriadok",
-      "c) Asertívnosť",
+      "a) Praktickosť,",
+      "b) Poriadok,",
+      "c) Asertívnosť,",
       "d) Kreatívnosť"
     ],
     "correctAnswer": "a), d)",
@@ -568,9 +578,9 @@
   {
     "question": "Aký typ investovania je najviac spojený s jednoduchou stratégiou \"kúp a drž\" (buy and hold), často s využitím fondov, ktoré kopírujú trhové indexy?",
     "options": [
-      "a) Rýchle obchodovanie",
-      "b) Pasívne investovanie",
-      "c) Investovanie do zlata",
+      "a) Rýchle obchodovanie,",
+      "b) Pasívne investovanie,",
+      "c) Investovanie do zlata,",
       "d) Aktívne vyberanie jednotlivých akcií"
     ],
     "correctAnswer": "b)",
@@ -717,7 +727,10 @@
   {
     "question": "aky typ investovania je investovanie do akcii?",
     "options": [
-      "a)aktivne b)pasivne c)multiplikativne d)asociativne"
+      "a)aktivne",
+      "b)pasivne",
+      "c)multiplikativne",
+      "d)asociativne"
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -813,8 +826,8 @@
   {
     "question": "Ako sa vola slovensky startup na tvorbu cv?",
     "options": [
-      "a) canva",
-      "b) visualcv",
+      "a) canva,",
+      "b) visualcv,",
       "c) kickresume"
     ],
     "correctAnswer": "c)",
@@ -921,7 +934,10 @@
   {
     "question": "Kde všade treba zverejniť svoj životopis?",
     "options": [
-      "a)LinkedIn b)nástenka na firme c)Profesia.sk d)úrad práce"
+      "a)LinkedIn",
+      "b)nástenka na firme",
+      "c)Profesia.sk",
+      "d)úrad práce"
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -951,9 +967,9 @@
   {
     "question": "Ktoré z nasledujúcich odvetví malo v roku 2021 najmenšiu konkurenciu, meranú ako priemerný počet reakcií na jednu pracovnú ponuku?",
     "options": [
-      "a) Telekomunikácie",
-      "b) Strojárstvo",
-      "c) Informačné technológie",
+      "a) Telekomunikácie,",
+      "b) Strojárstvo,",
+      "c) Informačné technológie,",
       "d) Elektrotechnika a energetika"
     ],
     "correctAnswer": "c)",
@@ -962,7 +978,10 @@
   {
     "question": "Ktora socialna siet je urcena na networking medzi ľudmi, firmami a rekruitermi?",
     "options": [
-      "Instagram, Linkedin, Facebook, Strava"
+      "a) Instagram",
+      "b) Linkedin",
+      "c) Facebook",
+      "d) Strava"
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": false
@@ -1044,9 +1063,9 @@
   {
     "question": "Kolko je roznych foriem pohovoru?",
     "options": [
-      "a) 3",
-      "b) 4",
-      "c), 5",
+      "a) 3,",
+      "b) 4,",
+      "c), 5,",
       "d) 6"
     ],
     "correctAnswer": "c)",
@@ -1130,7 +1149,10 @@
   {
     "question": "V čom firma Softec programuje svoje riešenia?",
     "options": [
-      "a)Java b)C# c)Python d)C++"
+      "a)Java",
+      "b)C#",
+      "c)Python",
+      "d)C++"
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": true

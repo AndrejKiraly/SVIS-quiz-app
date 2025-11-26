@@ -55,18 +55,53 @@ function isPureNumber(str) {
 
 /**
  * Parse answer options from the Možnosti field
- * Handles multi-line options separated by newlines
+ * Handles both multi-line options and single-line options with patterns like "a) text b) text"
  */
 function parseOptions(optionsText) {
   if (!optionsText) return [];
 
-  // Split by newlines first, then clean up
+  // First try: Split by newlines (for properly formatted questions)
   let options = optionsText.split(/\n+/).map(opt => opt.trim()).filter(opt => opt.length > 0);
 
-  // If no newlines found, try splitting by letter patterns like "a)", "b)", etc.
-  if (options.length <= 1) {
-    // Try to split by pattern like ", a)", ", b)" etc.
-    options = optionsText.split(/,\s*(?=[a-z]\))/i).map(opt => opt.trim()).filter(opt => opt.length > 0);
+  // If we have multiple lines, check if each line is a separate option
+  if (options.length > 1) {
+    // Check if lines start with letter patterns
+    const hasLetterPattern = options.every(opt => /^[a-z]\)/i.test(opt));
+    if (hasLetterPattern) {
+      return options;
+    }
+  }
+
+  // Second try: Single line with patterns like "a) text b) text" or "a)text b)text"
+  // Split by pattern: space (or nothing) followed by letter and closing parenthesis
+  const singleLinePattern = /\s*([a-dA-D])\)\s*/;
+
+  if (singleLinePattern.test(optionsText)) {
+    // Split using lookahead to keep the letter markers
+    options = optionsText.split(/\s+(?=[a-dA-D]\))/).map(opt => opt.trim()).filter(opt => opt.length > 0);
+
+    // If still only one option, try more aggressive split
+    if (options.length <= 1) {
+      // Split right before each letter followed by )
+      const parts = optionsText.split(/(?=[a-dA-D]\))/);
+      options = parts.map(opt => opt.trim()).filter(opt => opt.length > 0 && /^[a-dA-D]\)/.test(opt));
+    }
+
+    return options;
+  }
+
+  // Third try: Options separated by commas (like "Instagram, Linkedin, Facebook")
+  if (options.length === 1 && optionsText.includes(',')) {
+    const commaSplit = optionsText.split(',').map(opt => opt.trim()).filter(opt => opt.length > 0);
+
+    // Only use comma split if we don't have letter patterns
+    if (commaSplit.length > 1 && !commaSplit[0].match(/^[a-dA-D]\)/)) {
+      // Add letter prefixes a), b), c), d)
+      return commaSplit.map((opt, idx) => {
+        const letter = String.fromCharCode(97 + idx); // a, b, c, d
+        return `${letter}) ${opt}`;
+      });
+    }
   }
 
   return options;
@@ -98,8 +133,9 @@ function extractAnswerIdentifiers(correctAnswer) {
   const matches = correctAnswer.match(/[a-d]\)/gi);
 
   if (matches && matches.length > 0) {
-    // Normalize to lowercase and return in format "a), b)"
-    return matches.map(m => m.toLowerCase()).join(', ');
+    // Remove duplicates and normalize to lowercase
+    const uniqueMatches = [...new Set(matches.map(m => m.toLowerCase()))];
+    return uniqueMatches.join(', ');
   }
 
   // If no matches found with parentheses, try to find just letters

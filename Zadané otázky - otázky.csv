@@ -2,7 +2,7 @@ Timestamp,Vaše ID,Prednáška,Otázka,Možnosti,Správna odpoveď,Poznámka,0,,
 10/1/2025 15:17:02,120402,"(X) zatiaľ žiadna prednáška, toto je test",Ktoré z nasledujúcich patria medzi problémy spojené s učením umelej inteligencie (ML/AI),"a) Určenie príčiny a následku , b) Overlearning, c) Nekonečná pamäť a kapacita spracovania ,d) Moral dilemma, e) Nedostupnosť pravidiel","a), b), d)",(X) ee,0,,
 10/1/2025 15:21:43,120602,"(X) zatiaľ žiadna prednáška, toto je test",Čo znamená skratka AI ?,"a)Analog Input, b)Apple Intelligence, c)Artificial Intelligence",c)Artificial Intelligence,(X) ee,0,,
 10/1/2025 15:28:21,123427,"(X) zatiaľ žiadna prednáška, toto je test",Vyber správnu odpoveď Čo je to overlearnig,"a)Model sa učí príliš všeobecne a stráca sa presnosť, b)Model sa prispôsobí trénovacím dátam až tak, že sa stráca schopnosť generalizácie, c) Model sa učí iba na malej časti dát a ignoruje zvyšok, d) Model sa učí rýchlejšie ako človek",b),(X) ee,0,,
-10/1/2025 15:37:02,120476,"(X) zatiaľ žiadna prednáška, toto je test",Ktoý LLM model najmenej odpovedá nepravdivo,a)ChatGPT b)Mistral c)Grok d)Claude )Gemini,d) Claude,(X) ee,0,,
+10/1/2025 15:37:02,120476,"(X) zatiaľ žiadna prednáška, toto je test",Ktoý LLM model najmenej odpovedá nepravdivo,a)ChatGPT b)Mistral c)Grok d)Claude e)Gemini,d) Claude,(X) ee,0,,
 10/1/2025 15:39:00,115298,"(X) zatiaľ žiadna prednáška, toto je test",Čo znamená pojem bias (zaujatosť) v AI?,"a) model preferuje určité skupiny alebo výsledky na základe tréningových dát
 b) model vždy funguje správne na nových dátach
 c) model sa nikdy nenaučí diskriminovať",a),(X) ee,0,,
@@ -162,7 +162,7 @@ d) Moral dilema",b) Hallucinations,ako r.41,0,,
 b) Model sa prispôsobí trénovacím dátam až tak, že stráca schopnosť generalizácie
 c) Model sa učí iba na malej časti dát a ignoruje zvyšok
 d) Model sa učí rýchlejšie ako človek",b),17,1,,
-10/1/2025 15:58:56,120476,(A) AI etika,Ktoý LLM model najmenej odpovedá nepravdivo?,a)ChatGPT b)Mistral c)Grok d)Claude )Gemini,d) Claude,18,1,,
+10/1/2025 15:58:56,120476,(A) AI etika,Ktoý LLM model najmenej odpovedá nepravdivo?,a)ChatGPT b)Mistral c)Grok d)Claude e)Gemini,d) Claude,18,1,,
 10/1/2025 15:58:58,,(A) AI etika,ako budeme v chladiť AI dátove centrá?  ,a) dáme ich do mora b) zavesíme ich do vzduchy a budú mať otvor na tok vzduchu c) zakopeme ich do zeme ,A,"toto bolo 19, ale je to neznáme ID 111655",0,,
 10/1/2025 15:58:59,115338,(A) AI etika,Ako možno definovať morálnu dilemu v kontexte umelej inteligencie?,"a) situácia, keď treba voliť medzi dvoma či viacerými možnosťami a rozhodnutie musí mať etické zdôvodnenie 
 	b) technický problém medzi aplikáciou a serverom
