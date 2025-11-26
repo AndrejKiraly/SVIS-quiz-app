@@ -42,16 +42,26 @@ function shuffleOptions(question) {
 }
 
 /**
- * Extract answer identifier from option text
- * E.g., "a) Some text" -> "a)"
- * E.g., "A) Some text" -> "A"
+ * Extract answer identifier from option
+ * Can handle both object format {originalLetter, text} and string format "a) text"
+ * Returns the ORIGINAL letter from CSV
  */
-function extractAnswerIdentifier(optionText) {
-    const match = optionText.match(/^([a-d])\)?/i);
-    if (match) {
-        return match[1].toLowerCase();
+function extractAnswerIdentifier(option) {
+    // If option is an object with originalLetter, return it
+    if (typeof option === 'object' && option.originalLetter) {
+        return option.originalLetter.toLowerCase();
     }
-    return optionText.toLowerCase().trim();
+
+    // Fallback: if it's a string, try to extract letter
+    if (typeof option === 'string') {
+        const match = option.match(/^([a-d])\)?/i);
+        if (match) {
+            return match[1].toLowerCase();
+        }
+        return option.toLowerCase().trim();
+    }
+
+    return '';
 }
 
 /**
@@ -225,10 +235,21 @@ function calculateResults() {
             results.correctAnswers++;
         } else {
             results.wrongAnswers++;
+
+            // Format user answer to show text only
+            let formattedUserAnswer;
+            if (Array.isArray(userAnswer)) {
+                formattedUserAnswer = userAnswer.map(ans => {
+                    return typeof ans === 'object' ? ans.text : ans;
+                }).join(', ');
+            } else {
+                formattedUserAnswer = typeof userAnswer === 'object' ? userAnswer.text : userAnswer;
+            }
+
             results.wrongQuestions.push({
                 questionIndex: index,
                 question: question.question,
-                userAnswer: Array.isArray(userAnswer) ? userAnswer.join(', ') : userAnswer,
+                userAnswer: formattedUserAnswer,
                 correctAnswer: question.correctAnswer,
                 options: question.options
             });

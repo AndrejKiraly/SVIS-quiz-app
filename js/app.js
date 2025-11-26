@@ -90,9 +90,20 @@ function renderQuestion() {
     // Create option elements
     question.options.forEach((option, index) => {
         const optionId = `option-${index}`;
-        const isChecked = savedAnswers.includes(option);
 
-        // Extract answer identifier for comparison
+        // Get option text (handle both object and string format)
+        const optionText = typeof option === 'object' ? option.text : option;
+
+        // Check if this option was previously selected
+        // Compare by originalLetter for objects, or by text for strings
+        const isChecked = savedAnswers.some(savedAns => {
+            if (typeof savedAns === 'object' && typeof option === 'object') {
+                return savedAns.originalLetter === option.originalLetter;
+            }
+            return savedAns === option;
+        });
+
+        // Extract answer identifier for comparison (returns original letter)
         const optionIdentifier = extractAnswerIdentifier(option);
         const isCorrectAnswer = correctAnswerIds.includes(optionIdentifier);
 
@@ -117,13 +128,17 @@ function renderQuestion() {
         input.type = inputType;
         input.id = optionId;
         input.name = inputName;
-        input.value = option;
+        // Store the entire option object as JSON string, or the string itself
+        input.value = typeof option === 'object' ? JSON.stringify(option) : option;
         input.checked = isChecked;
         input.disabled = feedbackShown;
 
         const label = document.createElement('label');
         label.htmlFor = optionId;
-        label.textContent = option;
+
+        // Display with position-based letter (a, b, c, d based on current position)
+        const displayLetter = String.fromCharCode(97 + index); // a, b, c, d
+        label.textContent = `${displayLetter}) ${optionText}`;
 
         // Add click event to the entire option div (only if feedback not shown)
         if (!feedbackShown) {
@@ -164,7 +179,14 @@ function handleAnswerSelection(event) {
     if (question.isMultipleChoice) {
         // For checkboxes, get all checked values
         const checkedInputs = elements.optionsContainer.querySelectorAll('input:checked');
-        const selectedAnswers = Array.from(checkedInputs).map(inp => inp.value);
+        const selectedAnswers = Array.from(checkedInputs).map(inp => {
+            // Parse JSON string back to object, or return as is
+            try {
+                return JSON.parse(inp.value);
+            } catch {
+                return inp.value;
+            }
+        });
         saveAnswer(selectedAnswers);
 
         // Add selected class to checked options
@@ -173,7 +195,13 @@ function handleAnswerSelection(event) {
         });
     } else {
         // For radio buttons, get single value
-        saveAnswer(input.value);
+        let answerValue;
+        try {
+            answerValue = JSON.parse(input.value);
+        } catch {
+            answerValue = input.value;
+        }
+        saveAnswer(answerValue);
 
         // Add selected class to checked option
         input.closest('.option-item').classList.add('selected');

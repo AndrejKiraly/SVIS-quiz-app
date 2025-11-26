@@ -2,9 +2,18 @@
   {
     "question": "Ktoré z nasledujúcich predstavujú etické riziká spojené s umelou inteligenciou?",
     "options": [
-      "a) AI sa môže naučiť nežiadúce alebo škodlivé veci",
-      "b) AI môže byť zneužitá na neetické účely",
-      "c) AI samostatne upravuje svoje správanie"
+      {
+        "originalLetter": "a",
+        "text": "AI sa môže naučiť nežiadúce alebo škodlivé veci"
+      },
+      {
+        "originalLetter": "b",
+        "text": "AI môže byť zneužitá na neetické účely"
+      },
+      {
+        "originalLetter": "c",
+        "text": "AI samostatne upravuje svoje správanie"
+      }
     ],
     "correctAnswer": "a), b)",
     "isMultipleChoice": true
@@ -12,21 +21,45 @@
   {
     "question": "Čo znamená halucinácia pri AI generovaní textu?",
     "options": [
-      "A) AI náhodne vynechá niektoré časti informácie, aby bola odpoveď kratšia.",
-      "B) AI si vymyslí odpoveď alebo fakt, ktorý nie je pravdivý.",
-      "C) AI použije kreatívny jazyk a metafory, aby znela zaujímavejšie.",
-      "D) AI sa spolieha len na dáta z tréningu a nedokáže reagovať na nové otázky."
+      {
+        "originalLetter": "a",
+        "text": "AI náhodne vynechá niektoré časti informácie, aby bola odpoveď kratšia."
+      },
+      {
+        "originalLetter": "b",
+        "text": "AI si vymyslí odpoveď alebo fakt, ktorý nie je pravdivý."
+      },
+      {
+        "originalLetter": "c",
+        "text": "AI použije kreatívny jazyk a metafory, aby znela zaujímavejšie."
+      },
+      {
+        "originalLetter": "d",
+        "text": "AI sa spolieha len na dáta z tréningu a nedokáže reagovať na nové otázky."
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Aký je hlavný etický problém v situácii, keď autonómne vozidlo musí v kritickej situácii urobiť rozhodnutie medzi minimalizovaním škody pre pasažierov a pre chodcov?",
     "options": [
-      "a) Náklady na výrobu senzorov vozidla",
-      "b) Rýchlosť, akou vozidlo dokáže analyzovať dopravné predpisy",
-      "c) \"Problém voza\" (Trolley Problem) – konflikt medzi rôznymi morálnymi imperatívmi a hodnotami životov",
-      "d) Obmedzená kapacita batérie vozidla"
+      {
+        "originalLetter": "a",
+        "text": "Náklady na výrobu senzorov vozidla"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Rýchlosť, akou vozidlo dokáže analyzovať dopravné predpisy"
+      },
+      {
+        "originalLetter": "c",
+        "text": "\"Problém voza\" (Trolley Problem) – konflikt medzi rôznymi morálnymi imperatívmi a hodnotami životov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Obmedzená kapacita batérie vozidla"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -34,10 +67,22 @@
   {
     "question": "Čo je morálna dilema pri umelej inteligencii?",
     "options": [
-      "a) Situácia, keď je potrebné rozhodnúť sa medzi viacerými možnosťami, pričom každá má svoje morálne dôsledky",
-      "b) Problém, keď systém AI nedokáže nájsť technické riešenie úlohy",
-      "c) Konflikt medzi rýchlosťou výpočtu a spotrebou energie systému",
-      "d) Každý prípad, keď AI pracuje s neúplnými alebo chybnými dátami"
+      {
+        "originalLetter": "a",
+        "text": "Situácia, keď je potrebné rozhodnúť sa medzi viacerými možnosťami, pričom každá má svoje morálne dôsledky"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Problém, keď systém AI nedokáže nájsť technické riešenie úlohy"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Konflikt medzi rýchlosťou výpočtu a spotrebou energie systému"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Každý prípad, keď AI pracuje s neúplnými alebo chybnými dátami"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -45,32 +90,68 @@
   {
     "question": "Ktoré tvrdenie správne opisuje etickú dilemu v kontexte umelej inteligencie (napr. Moral Machine Test, Fat Man Problem)?",
     "options": [
-      "a) Etická dilema nastáva, keď AI musí rozhodovať medzi viacerými možnosťami, ktoré majú odlišné morálne dôsledky",
-      "b) Etická dilema je vždy riešiteľná jednoduchým algoritmom bez kontroverzie",
-      "c) Príkladom etickej dilemy je voľba AI v autonómnom vozidle, koho zachrániť pri nehode",
-      "d) Etické dilemy sa v AI netýkajú, lebo AI nerozmýšľa, iba vykonáva matematické výpočty"
+      {
+        "originalLetter": "a",
+        "text": "Etická dilema nastáva, keď AI musí rozhodovať medzi viacerými možnosťami, ktoré majú odlišné morálne dôsledky"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Etická dilema je vždy riešiteľná jednoduchým algoritmom bez kontroverzie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Príkladom etickej dilemy je voľba AI v autonómnom vozidle, koho zachrániť pri nehode"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Etické dilemy sa v AI netýkajú, lebo AI nerozmýšľa, iba vykonáva matematické výpočty"
+      }
     ],
-    "correctAnswer": "a), c)",
+    "correctAnswer": "a, c",
     "isMultipleChoice": true
   },
   {
     "question": "Čo znamená skratka AGI ?",
     "options": [
-      "a) AI, ktorá je špecializovaná len na jednu úlohu,",
-      "b) AI, ktorá dokáže vykonávať ľudskú intelektuálnu úlohu,",
-      "c) AI, ktorá sa používa len v priemysle,",
-      "d) AI, ktorá sa učí rýchlejšie ako ľudia\","
+      {
+        "originalLetter": "a",
+        "text": "AI, ktorá je špecializovaná len na jednu úlohu,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "AI, ktorá dokáže vykonávať ľudskú intelektuálnu úlohu,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "AI, ktorá sa používa len v priemysle,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "AI, ktorá sa učí rýchlejšie ako ľudia\","
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "b",
     "isMultipleChoice": false
   },
   {
     "question": "Aký prístup k regulácii AI používa Európska únia v rámci EU AI Act?",
     "options": [
-      "a) Test & report models",
-      "b) Risk-based approach",
-      "c) Úplný zákaz všetkých AI systémov",
-      "d) Dobrovoľná samouregulácia bez sankcií"
+      {
+        "originalLetter": "a",
+        "text": "Test & report models"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Risk-based approach"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Úplný zákaz všetkých AI systémov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Dobrovoľná samouregulácia bez sankcií"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -78,20 +159,49 @@
   {
     "question": "Ktoré tvrdenia o umelej inteligencii a etike sú pravdivé?",
     "options": [
-      "a) AI môže reprodukovať zaujatosti z dát,",
-      "b) Etické dilemy v AI sa týkajú iba technických problémov,",
-      "c) Transparentnosť algoritmov je dôležitá pre dôveru,",
-      "d) Autonómne systémy môžu vyvolať právnu zodpovednosť,"
+      {
+        "originalLetter": "a",
+        "text": "AI môže reprodukovať zaujatosti z dát,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Etické dilemy v AI sa týkajú iba technických problémov,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Transparentnosť algoritmov je dôležitá pre dôveru,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Autonómne systémy môžu vyvolať právnu zodpovednosť,"
+      }
     ],
-    "correctAnswer": "a), c), d)",
+    "correctAnswer": "a, c, d",
     "isMultipleChoice": true
   },
   {
     "question": "Ktoré z nasledujúcich patria medzi problémy spojené s učením umelej inteligencie (ML/AI)",
     "options": [
-      "a) Určenie príčiny a následku ,",
-      "b) Overlearning,",
-      "c) Nekonečná pamäť a kapacita spracovania ,d) Moral dilemma, e) Nedostupnosť pravidiel"
+      {
+        "originalLetter": "a",
+        "text": "Určenie príčiny a následku ,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Overlearning,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nekonečná pamäť a kapacita spracovania ,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Moral dilemma,"
+      },
+      {
+        "originalLetter": "e",
+        "text": "Nedostupnosť pravidiel"
+      }
     ],
     "correctAnswer": "a), b), d)",
     "isMultipleChoice": true
@@ -99,10 +209,22 @@
   {
     "question": "Aké etické dilemy vznikajú v súvislosti s autonómnymi vozidlami?",
     "options": [
-      "a) Znižovanie dopravných zápch",
-      "b) Zlepšenie technológie batérií",
-      "c) Efektivita riadenia",
-      "d) Riešenie morálnych rozhodnutí pri nehodách"
+      {
+        "originalLetter": "a",
+        "text": "Znižovanie dopravných zápch"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zlepšenie technológie batérií"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Efektivita riadenia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Riešenie morálnych rozhodnutí pri nehodách"
+      }
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": false
@@ -110,10 +232,22 @@
   {
     "question": "Ako sa nazýva problém, keď AI modely generujú nepravdivé alebo zavádzajúce informácie, ktoré prezentujú ako fakty?",
     "options": [
-      "a) Overlearning",
-      "b) Hallucinations",
-      "c) Training data poisoning",
-      "d) Moral dilema"
+      {
+        "originalLetter": "a",
+        "text": "Overlearning"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Hallucinations"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Training data poisoning"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Moral dilema"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -121,9 +255,18 @@
   {
     "question": "Čo znamená skratka AI ?",
     "options": [
-      "a)Analog Input,",
-      "b)Apple Intelligence,",
-      "c)Artificial Intelligence"
+      {
+        "originalLetter": "a",
+        "text": "Analog Input,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Apple Intelligence,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Artificial Intelligence"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": true
@@ -131,11 +274,26 @@
   {
     "question": "Čo je data mining?",
     "options": [
-      "A) Proces fyzickej ťažby dát zo serverov.",
-      "B) Proces objavovania skrytých vzorov, vzťahov a znalostí v dátach.",
-      "C) Proces vytvárania záloh a archivácie veľkých databáz.",
-      "D) Proces manuálneho analyzovania dokumentov.",
-      "E) Proces šifrovania dát pre bezpečnosť."
+      {
+        "originalLetter": "a",
+        "text": "Proces fyzickej ťažby dát zo serverov."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Proces objavovania skrytých vzorov, vzťahov a znalostí v dátach."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Proces vytvárania záloh a archivácie veľkých databáz."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Proces manuálneho analyzovania dokumentov."
+      },
+      {
+        "originalLetter": "e",
+        "text": "Proces šifrovania dát pre bezpečnosť."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -143,20 +301,41 @@
   {
     "question": "V čom sa odlišuje prediction model od reasoning modelu?",
     "options": [
-      "A) Prediction sa spolieha na vzory v dátach, Reasoning dokáže krok po kroku logicky odvodzovať.",
-      "B) Prediction vždy detailne vysvetľuje postup, Reasoning len tipuje výsledok.",
-      "C) Reasoning je určený na komplexné úlohy s logickými krokmi, Prediction na jednoduché predikcie ako klasifikácia.",
-      "D) Oba sú rovnaké modely, rozdiel je len v názve."
+      {
+        "originalLetter": "a",
+        "text": "Prediction sa spolieha na vzory v dátach, Reasoning dokáže krok po kroku logicky odvodzovať."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Prediction vždy detailne vysvetľuje postup, Reasoning len tipuje výsledok."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Reasoning je určený na komplexné úlohy s logickými krokmi, Prediction na jednoduché predikcie ako klasifikácia."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Oba sú rovnaké modely, rozdiel je len v názve."
+      }
     ],
-    "correctAnswer": "a), c)",
+    "correctAnswer": "A,C",
     "isMultipleChoice": true
   },
   {
     "question": "Čo môže spôsobiť jav overlearning pri umelej inteligencii (napríklad pri autonómnych vozidlách trénovaných na závodnej dráhe)?",
     "options": [
-      "a) Nesprávnu navigáciu a zvýšenie počtu kolízií",
-      "b) Neschopnosť správne fungovať na iných dráhach, ako bola AI natrenovaná",
-      "c) Zrýchlenie jazdy na novej trati"
+      {
+        "originalLetter": "a",
+        "text": "Nesprávnu navigáciu a zvýšenie počtu kolízií"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Neschopnosť správne fungovať na iných dráhach, ako bola AI natrenovaná"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zrýchlenie jazdy na novej trati"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -164,21 +343,45 @@
   {
     "question": "Označ významné legislatívne snahy zamerané na kontrolu umelej inteligencie:",
     "options": [
-      "a) Geneva AI Treaty",
-      "b) EU AI Act",
-      "c) California AI Bill",
-      "d) NATO AI Defence Agreement"
+      {
+        "originalLetter": "a",
+        "text": "Geneva AI Treaty"
+      },
+      {
+        "originalLetter": "b",
+        "text": "EU AI Act"
+      },
+      {
+        "originalLetter": "c",
+        "text": "California AI Bill"
+      },
+      {
+        "originalLetter": "d",
+        "text": "NATO AI Defence Agreement"
+      }
     ],
-    "correctAnswer": "b), c)",
+    "correctAnswer": "b,c",
     "isMultipleChoice": true
   },
   {
     "question": "Vyber spr8vnu odpoveď Čo je overlearning (preučenie) v strojovom učení?",
     "options": [
-      "a) Model sa učí príliš všeobecne a stráca presnosť",
-      "b) Model sa prispôsobí trénovacím dátam až tak, že stráca schopnosť generalizácie",
-      "c) Model sa učí iba na malej časti dát a ignoruje zvyšok",
-      "d) Model sa učí rýchlejšie ako človek"
+      {
+        "originalLetter": "a",
+        "text": "Model sa učí príliš všeobecne a stráca presnosť"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Model sa prispôsobí trénovacím dátam až tak, že stráca schopnosť generalizácie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Model sa učí iba na malej časti dát a ignoruje zvyšok"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Model sa učí rýchlejšie ako človek"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -186,10 +389,26 @@
   {
     "question": "Ktoý LLM model najmenej odpovedá nepravdivo?",
     "options": [
-      "a)ChatGPT",
-      "b)Mistral",
-      "c)Grok",
-      "d)Claude e)Gemini"
+      {
+        "originalLetter": "a",
+        "text": "ChatGPT"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Mistral"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Grok"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Claude"
+      },
+      {
+        "originalLetter": "e",
+        "text": "Gemini"
+      }
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": true
@@ -197,11 +416,26 @@
   {
     "question": "Ako fungus deep learning ?",
     "options": [
-      "A) Metóda biologického štúdia húb (fungus).",
-      "B) Podmnožina strojového učenia založená na umelých neurónových sieťach s viacerými vrstvami.",
-      "C) Proces manuálneho programovania všetkých pravidiel do systému.",
-      "D) Technika ukladania dát do hlbokých databáz.",
-      "E) Softvér na vizualizáciu dát v reálnom čase."
+      {
+        "originalLetter": "a",
+        "text": "Metóda biologického štúdia húb (fungus)."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Podmnožina strojového učenia založená na umelých neurónových sieťach s viacerými vrstvami."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Proces manuálneho programovania všetkých pravidiel do systému."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Technika ukladania dát do hlbokých databáz."
+      },
+      {
+        "originalLetter": "e",
+        "text": "Softvér na vizualizáciu dát v reálnom čase."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -220,10 +454,22 @@
   {
     "question": "Ide o proces, pri ktorom sa na základe dostupných dát odhaduje, čo sa stane v budúcnosti.",
     "options": [
-      "A) Predikcia",
-      "B) Reasoning",
-      "C) Analýza dát",
-      "D) Interpretácia"
+      {
+        "originalLetter": "a",
+        "text": "Predikcia"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Reasoning"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Analýza dát"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Interpretácia"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -231,10 +477,22 @@
   {
     "question": "Vyberte správnu možnosť: Odpovede ktorého modelu obsahujú najvyššie % nepravdivých informácií (pre August 2025)?",
     "options": [
-      "A) Perplexity",
-      "B) ChatGPT",
-      "C) Inflection",
-      "D) Copilot"
+      {
+        "originalLetter": "a",
+        "text": "Perplexity"
+      },
+      {
+        "originalLetter": "b",
+        "text": "ChatGPT"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Inflection"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Copilot"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -242,10 +500,22 @@
   {
     "question": "Čo skúmal projekt Moral Machine?",
     "options": [
-      "a) Efektivitu algoritmov pri spracovaní obrazu v autonómnych autách",
-      "b) Názory ľudí na to, ako by mala AI rozhodovať v etických dilemach (napr. koho zachrániť pri nehode)",
-      "c) Schopnosť AI vytvárať realistické simulácie dopravných situácií",
-      "d) Technické limity rýchlosti rozhodovania autonómnych vozidiel"
+      {
+        "originalLetter": "a",
+        "text": "Efektivitu algoritmov pri spracovaní obrazu v autonómnych autách"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Názory ľudí na to, ako by mala AI rozhodovať v etických dilemach (napr. koho zachrániť pri nehode)"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Schopnosť AI vytvárať realistické simulácie dopravných situácií"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Technické limity rýchlosti rozhodovania autonómnych vozidiel"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -253,10 +523,22 @@
   {
     "question": "Ktorý z uvedených problémov nepredstavuje ekologickú záťaž spojenú s používaním AI?",
     "options": [
-      "a) Spotreba vody pri chladení dátových centier",
-      "b) Riziko halucinácie LLM modelu",
-      "c) Výstavba dátových centier na ornej pôde",
-      "d) Vysoká spotreba elektrickej energie"
+      {
+        "originalLetter": "a",
+        "text": "Spotreba vody pri chladení dátových centier"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Riziko halucinácie LLM modelu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Výstavba dátových centier na ornej pôde"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Vysoká spotreba elektrickej energie"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -264,10 +546,22 @@
   {
     "question": "Ktorý z nasledujúcich NIE JE súčasťou emocionálnej inteligencie?",
     "options": [
-      "a) Matematické a logické myslenie",
-      "b) Sebaovládanie",
-      "c) Sociálne zručnosti",
-      "d) Schopnosť rozpoznávať emócie druhých"
+      {
+        "originalLetter": "a",
+        "text": "Matematické a logické myslenie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Sebaovládanie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Sociálne zručnosti"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Schopnosť rozpoznávať emócie druhých"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -275,10 +569,22 @@
   {
     "question": "Ktoré tvrdenie najlepšie vystihuje podstatu Myers-Briggs Type Indicator (MBTI)?",
     "options": [
-      "a) MBTI rozdeľuje osobnosti podľa úrovne inteligencie a emocionálnej stability.",
-      "b) MBTI určuje 16 typov osobnosti na základe štyroch dichotómií: extroverzia/introverzia, senzorika/intuícia, myslenie/cítenie a usudzovanie/vnímanie.",
-      "c) MBTI klasifikuje ľudí podľa ich profesijných schopností a preferencií v tíme.",
-      "d) MBTI meria mieru introverzie a extroverzie ako jediný faktor osobnosti."
+      {
+        "originalLetter": "a",
+        "text": "MBTI rozdeľuje osobnosti podľa úrovne inteligencie a emocionálnej stability."
+      },
+      {
+        "originalLetter": "b",
+        "text": "MBTI určuje 16 typov osobnosti na základe štyroch dichotómií: extroverzia/introverzia, senzorika/intuícia, myslenie/cítenie a usudzovanie/vnímanie."
+      },
+      {
+        "originalLetter": "c",
+        "text": "MBTI klasifikuje ľudí podľa ich profesijných schopností a preferencií v tíme."
+      },
+      {
+        "originalLetter": "d",
+        "text": "MBTI meria mieru introverzie a extroverzie ako jediný faktor osobnosti."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -286,9 +592,18 @@
   {
     "question": "Prečo je dôležité rozvíjať svoju osobnosť?",
     "options": [
-      "a) spoznať silné stránky a rozvíjať ich",
-      "b) spoznať slabé stránky a naučiť sa s nimi pracovať",
-      "c) zrýchlenie premýšľania"
+      {
+        "originalLetter": "a",
+        "text": "spoznať silné stránky a rozvíjať ich"
+      },
+      {
+        "originalLetter": "b",
+        "text": "spoznať slabé stránky a naučiť sa s nimi pracovať"
+      },
+      {
+        "originalLetter": "c",
+        "text": "zrýchlenie premýšľania"
+      }
     ],
     "correctAnswer": "a), b)",
     "isMultipleChoice": true
@@ -296,10 +611,22 @@
   {
     "question": "Ktoré štyri dimenzie osobnosti sú základom MBTI typológie?",
     "options": [
-      "a) Extroverzia / Introverzia; Stabilita / Nestabilita; Otvorenosť / Uzavretosť; Zodpovednosť / Impulzívnosť",
-      "b) Extroverzia / Introverzia; Senzorika / Intuícia; Myslenie / Cítenie; Usudzovanie / Vnímanie",
-      "c) Dominancia / Submisivita; Spontánnosť / Racionalita; Empatia / Analytickosť; Trpezlivosť / Netrpezlivosť",
-      "d) Racionalita / Emocionalita; Agresivita / Pasivita; Zvedavosť / Uzavretosť; Spolupráca / Súťaživosť"
+      {
+        "originalLetter": "a",
+        "text": "Extroverzia / Introverzia; Stabilita / Nestabilita; Otvorenosť / Uzavretosť; Zodpovednosť / Impulzívnosť"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Extroverzia / Introverzia; Senzorika / Intuícia; Myslenie / Cítenie; Usudzovanie / Vnímanie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Dominancia / Submisivita; Spontánnosť / Racionalita; Empatia / Analytickosť; Trpezlivosť / Netrpezlivosť"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Racionalita / Emocionalita; Agresivita / Pasivita; Zvedavosť / Uzavretosť; Spolupráca / Súťaživosť"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -307,10 +634,22 @@
   {
     "question": "Ktoré zručnosti patria medzi oblasti KOMUNIKÁCIE v rámci rozvoja osobnosti?",
     "options": [
-      "a) Rapport, Assertiveness, Conflict resolution, Public speaking",
-      "b) People management, Team management, Delegation",
-      "c) Self-education, Creativity, Leadership",
-      "d) Coaching, Vedenie, Vyjednávanie"
+      {
+        "originalLetter": "a",
+        "text": "Rapport, Assertiveness, Conflict resolution, Public speaking"
+      },
+      {
+        "originalLetter": "b",
+        "text": "People management, Team management, Delegation"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Self-education, Creativity, Leadership"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Coaching, Vedenie, Vyjednávanie"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -318,10 +657,22 @@
   {
     "question": "Koľko typov osobnosti rozlišuje Myers-Briggs Type Indicator (MBTI)?",
     "options": [
-      "a) 8",
-      "b) 12",
-      "c) 16",
-      "d) 20"
+      {
+        "originalLetter": "a",
+        "text": "8"
+      },
+      {
+        "originalLetter": "b",
+        "text": "12"
+      },
+      {
+        "originalLetter": "c",
+        "text": "16"
+      },
+      {
+        "originalLetter": "d",
+        "text": "20"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -329,10 +680,22 @@
   {
     "question": "Čo znamená skratka MBTI?",
     "options": [
-      "A) Multiple Behavior Test Inventory",
-      "B) Mind-Based Typology Index",
-      "C) Myers-Briggs Type Indicator",
-      "D) Model of Basic Temperament Insights"
+      {
+        "originalLetter": "a",
+        "text": "Multiple Behavior Test Inventory"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Mind-Based Typology Index"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Myers-Briggs Type Indicator"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Model of Basic Temperament Insights"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -340,21 +703,45 @@
   {
     "question": "Aké typy osobností existujú podľa Carla Junga?",
     "options": [
-      "a) introver",
-      "b) súdiaci",
-      "c) vnímavý",
-      "d) extrovert"
+      {
+        "originalLetter": "a",
+        "text": "introver"
+      },
+      {
+        "originalLetter": "b",
+        "text": "súdiaci"
+      },
+      {
+        "originalLetter": "c",
+        "text": "vnímavý"
+      },
+      {
+        "originalLetter": "d",
+        "text": "extrovert"
+      }
     ],
-    "correctAnswer": "d)",
+    "correctAnswer": "všetky odpovede sú správne",
     "isMultipleChoice": true
   },
   {
     "question": "Aký príznak predstierali dobrovoľníci v Rosenhanovom experimente, aby pôsobili ako psychicky chorí?",
     "options": [
-      "a) Bolesť hlavy",
-      "b) Počuli hlasy",
-      "c) Halucinácie",
-      "d) Nespavosť"
+      {
+        "originalLetter": "a",
+        "text": "Bolesť hlavy"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Počuli hlasy"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Halucinácie"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Nespavosť"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -362,9 +749,18 @@
   {
     "question": "Ktoré z nasledujúcich prístupov najviac podporujú efektívny osobnostný rozvoj?",
     "options": [
-      "a) Pravidelné stanovovanie osobných cieľov",
-      "b) Učenie sa novým zručnostiam",
-      "c) Porovnávanie sa s ostatnými"
+      {
+        "originalLetter": "a",
+        "text": "Pravidelné stanovovanie osobných cieľov"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Učenie sa novým zručnostiam"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Porovnávanie sa s ostatnými"
+      }
     ],
     "correctAnswer": "a), b)",
     "isMultipleChoice": true
@@ -372,31 +768,64 @@
   {
     "question": "Ktorá z nasledujúcich schopností osobnosti patrí do kategórie \"Vedenie\"?",
     "options": [
-      "a) Conflict resolution",
-      "b) Public speaking",
-      "c) Team management",
-      "d) Creativity"
+      {
+        "originalLetter": "a",
+        "text": "Conflict resolution"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Public speaking"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Team management"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Creativity"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ako vyjednávať o plate?",
     "options": [
-      "a) povedať presnú sumu",
-      "b) povedať rozsah",
-      "c) povedať sumu uvedenú v inzeráte"
+      {
+        "originalLetter": "a",
+        "text": "povedať presnú sumu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "povedať rozsah"
+      },
+      {
+        "originalLetter": "c",
+        "text": "povedať sumu uvedenú v inzeráte"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "B",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorá z nasledujúcich odpovedí na otázku z pohovoru ‚Aký nástupný plat si predstavujete?‘ je najvhodnejšia na dosiahnutie čo najvyššieho platu, ak je v inzeráte uvedený nástupný plat 1 800 €?",
     "options": [
-      "a) 1900€,",
-      "b) 2000€,",
-      "c) 1900€ až 2300€,",
-      "d) 2300€"
+      {
+        "originalLetter": "a",
+        "text": "1900€,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "2000€,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "1900€ až 2300€,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "2300€"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -404,44 +833,95 @@
   {
     "question": "Ktoré tvrdenia o typoch osobnosti podľa teórie Myers-Briggs (MBTI) sú pravdivé?",
     "options": [
-      "a) Introvert čerpá energiu z kontaktu s ľuďmi",
-      "b) Zmyslový typ sa zameriava na praktické a konkrétne informácie",
-      "c) Intuitívny typ sa zameriava na tvorivé a abstraktné myšlienky",
-      "d) Súcitiaci (Feeling) typ sa rozhoduje najmä rozumom",
-      "e) Súdici (Judging) typ preferuje poriadok a plánovanie"
+      {
+        "originalLetter": "a",
+        "text": "Introvert čerpá energiu z kontaktu s ľuďmi"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zmyslový typ sa zameriava na praktické a konkrétne informácie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Intuitívny typ sa zameriava na tvorivé a abstraktné myšlienky"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Súcitiaci (Feeling) typ sa rozhoduje najmä rozumom"
+      },
+      {
+        "originalLetter": "e",
+        "text": "Súdici (Judging) typ preferuje poriadok a plánovanie"
+      }
     ],
-    "correctAnswer": "b), c)",
+    "correctAnswer": "b,c,e",
     "isMultipleChoice": true
   },
   {
     "question": "Čo určuje MBTI test?",
     "options": [
-      "a) Či je človek introvert alebo extrover",
-      "b) Typ osobnosti",
-      "c) Druh pracovitosti",
-      "d) Štýl učenia"
+      {
+        "originalLetter": "a",
+        "text": "Či je človek introvert alebo extrover"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Typ osobnosti"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Druh pracovitosti"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Štýl učenia"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Kto vytvoril teóriu psychologických typov v roku 1923?",
     "options": [
-      "A).Sigmunt Freud",
-      "B). Carl Jung",
-      "C)Abraham Maslow",
-      "D) Isabel Briggs"
+      {
+        "originalLetter": "a",
+        "text": ".Sigmunt Freud"
+      },
+      {
+        "originalLetter": "b",
+        "text": ". Carl Jung"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Abraham Maslow"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Isabel Briggs"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "c)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktoré vlastnosti sú typické pre zmyslový (Sensing) a intuitívny (Intuition) typ osobnosti podľa MBTI?",
     "options": [
-      "a) Praktickosť,",
-      "b) Poriadok,",
-      "c) Asertívnosť,",
-      "d) Kreatívnosť"
+      {
+        "originalLetter": "a",
+        "text": "Praktickosť,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Poriadok,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Asertívnosť,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Kreatívnosť"
+      }
     ],
     "correctAnswer": "a), d)",
     "isMultipleChoice": true
@@ -449,31 +929,64 @@
   {
     "question": "Ktorý typ vedenia ľudí je nesprávny pri rozvoji osobnosti ?",
     "options": [
-      "A)Coaching",
-      "B)Leadership",
-      "C)Motivation management"
+      {
+        "originalLetter": "a",
+        "text": "Coaching"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Leadership"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Motivation management"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ako sa nazýva technika, pri ktorej žiadaš o plat v určitom rozpätí namiesto konkrétnej sumy?",
     "options": [
-      "a) Technika ticha",
-      "b) Kotvenie (anchoring)",
-      "c) Cenové rozpätie (anchoring range / bracketing)",
-      "d) Ultimátne vyjednávanie"
+      {
+        "originalLetter": "a",
+        "text": "Technika ticha"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Kotvenie (anchoring)"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Cenové rozpätie (anchoring range / bracketing)"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Ultimátne vyjednávanie"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorý z nasledujúcich prvkov najviac prispieva k rozvoju emocionálnej inteligencie?",
     "options": [
-      "a) Schopnosť rýchlo riešiť matematické úlohy",
-      "b) Schopnosť rozpoznať a ovládať vlastné emócie",
-      "c) Mechanické zapamätávanie si faktov",
-      "d) Neustále porovnávanie sa s ostatnými"
+      {
+        "originalLetter": "a",
+        "text": "Schopnosť rýchlo riešiť matematické úlohy"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Schopnosť rozpoznať a ovládať vlastné emócie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Mechanické zapamätávanie si faktov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Neustále porovnávanie sa s ostatnými"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -481,21 +994,45 @@
   {
     "question": "Ktorý typ osobnosti má tendenciu zameriavať sa na detaily, presnosť a kvalitu podľa modelu DiSC?",
     "options": [
-      "a) Dominantný (D – Dominance)",
-      "b) Ovplyvňujúci (I – Influence)",
-      "c) Stabilný (S – Steadiness)",
-      "d) Konštruktívny (C – Conscientiousness)"
+      {
+        "originalLetter": "a",
+        "text": "Dominantný (D – Dominance)"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Ovplyvňujúci (I – Influence)"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Stabilný (S – Steadiness)"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Konštruktívny (C – Conscientiousness)"
+      }
     ],
-    "correctAnswer": "d)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorý MBTI typ sa označuje ako Adventurer(Dobrodruh)-vždy pripravený skúšať niečo nové",
     "options": [
-      "a)ISFP",
-      "b)ESTJ",
-      "c)INTP",
-      "d)ESTP"
+      {
+        "originalLetter": "a",
+        "text": "ISFP"
+      },
+      {
+        "originalLetter": "b",
+        "text": "ESTJ"
+      },
+      {
+        "originalLetter": "c",
+        "text": "INTP"
+      },
+      {
+        "originalLetter": "d",
+        "text": "ESTP"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -503,9 +1040,18 @@
   {
     "question": "Kto z nasledujúcich psychológov zaviedol koncept osobnostných typov INTROVERT a EXTROVERT?",
     "options": [
-      "a) Sigmund Freud",
-      "b) Carl Jung",
-      "c) Ivan Pavlov"
+      {
+        "originalLetter": "a",
+        "text": "Sigmund Freud"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Carl Jung"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Ivan Pavlov"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -513,42 +1059,87 @@
   {
     "question": "Koľko strán je celkovo určených v CliftonStrengths:",
     "options": [
-      "a) 25",
-      "b) 5",
-      "c) 34",
-      "d) 17"
+      {
+        "originalLetter": "a",
+        "text": "25"
+      },
+      {
+        "originalLetter": "b",
+        "text": "5"
+      },
+      {
+        "originalLetter": "c",
+        "text": "34"
+      },
+      {
+        "originalLetter": "d",
+        "text": "17"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "c",
     "isMultipleChoice": false
   },
   {
     "question": "Prečo je výhodnejšie investovať menšie sumy pravidelne (DCA) namiesto vloženia veľkej sumy naraz?",
     "options": [
-      "a) Znižuje riziko, že investujeme v nevhodnom čase (napr. pri cenovom maxime)",
-      "b) Umožňuje nakupovať viac podielov, keď je cena nižšia",
-      "c) Zaručuje vždy vyšší výnos ako jednorazová investícia",
-      "d) Pomáha vyhnúť sa emocionálnym rozhodnutiam pri kolísaní trhu"
+      {
+        "originalLetter": "a",
+        "text": "Znižuje riziko, že investujeme v nevhodnom čase (napr. pri cenovom maxime)"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Umožňuje nakupovať viac podielov, keď je cena nižšia"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zaručuje vždy vyšší výnos ako jednorazová investícia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Pomáha vyhnúť sa emocionálnym rozhodnutiam pri kolísaní trhu"
+      }
     ],
-    "correctAnswer": "a), b), d)",
+    "correctAnswer": "a, b, d",
     "isMultipleChoice": true
   },
   {
     "question": "Poplatok za riadenie fondu (management fee) sa účtuje:",
     "options": [
-      "a) Ako jednorazový poplatok pri vstupe",
-      "b) Pravidelne, ako percento z hodnoty fondu za správu",
-      "c) Len pri predaji",
-      "d) Len pri výbere zisku"
+      {
+        "originalLetter": "a",
+        "text": "Ako jednorazový poplatok pri vstupe"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pravidelne, ako percento z hodnoty fondu za správu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Len pri predaji"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Len pri výbere zisku"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "d)",
     "isMultipleChoice": false
   },
   {
     "question": "Dokedy odporúča držať pasívne investície Warren Buffett?",
     "options": [
-      "a)\t1 rok",
-      "b)\t10 rokov",
-      "c)\tDo nekonečna"
+      {
+        "originalLetter": "a",
+        "text": "1 rok"
+      },
+      {
+        "originalLetter": "b",
+        "text": "10 rokov"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Do nekonečna"
+      }
     ],
     "correctAnswer": "С",
     "isMultipleChoice": false
@@ -556,10 +1147,22 @@
   {
     "question": "Investujete 100 000 €. Trh klesne o 20% a následne stúpne o 20%. Koľko vlastníte?",
     "options": [
-      "A) 80 000 €",
-      "B) 96 000 €",
-      "C) 120 000 €",
-      "D) 90 000 €"
+      {
+        "originalLetter": "a",
+        "text": "80 000 €"
+      },
+      {
+        "originalLetter": "b",
+        "text": "96 000 €"
+      },
+      {
+        "originalLetter": "c",
+        "text": "120 000 €"
+      },
+      {
+        "originalLetter": "d",
+        "text": "90 000 €"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -567,10 +1170,22 @@
   {
     "question": "Čo znamená, keď je fond UCITS ?",
     "options": [
-      "A) Označenie pre fond, ktorý garantuje fixný ročný výnos bez rizika.",
-      "B) Investuje výhradne do nehnuteľností.",
-      "C) Fond, ktorý spĺňa pravidlá európskej smernice UCITS – pravidlá regularizácie retailových fondov v EÚ.",
-      "D) Označenie pre fondy obchodované na burze v USA."
+      {
+        "originalLetter": "a",
+        "text": "Označenie pre fond, ktorý garantuje fixný ročný výnos bez rizika."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Investuje výhradne do nehnuteľností."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Fond, ktorý spĺňa pravidlá európskej smernice UCITS – pravidlá regularizácie retailových fondov v EÚ."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Označenie pre fondy obchodované na burze v USA."
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -578,10 +1193,22 @@
   {
     "question": "Aký typ investovania je najviac spojený s jednoduchou stratégiou \"kúp a drž\" (buy and hold), často s využitím fondov, ktoré kopírujú trhové indexy?",
     "options": [
-      "a) Rýchle obchodovanie,",
-      "b) Pasívne investovanie,",
-      "c) Investovanie do zlata,",
-      "d) Aktívne vyberanie jednotlivých akcií"
+      {
+        "originalLetter": "a",
+        "text": "Rýchle obchodovanie,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pasívne investovanie,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Investovanie do zlata,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Aktívne vyberanie jednotlivých akcií"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -589,20 +1216,41 @@
   {
     "question": "Čo znamená stratégia DCA?",
     "options": [
-      "A) Jednorazová investícia",
-      "B) Pravidelné investovanie rovnakej sumy",
-      "C) Rýchle obchodovanie"
+      {
+        "originalLetter": "a",
+        "text": "Jednorazová investícia"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pravidelné investovanie rovnakej sumy"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Rýchle obchodovanie"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "c)",
     "isMultipleChoice": false
   },
   {
     "question": "Čo znamená diverzifikácia v investovaní?",
     "options": [
-      "a) Sústreďovanie investícií do jedného aktíva s najvyšším výnosom",
-      "b) Rozdelenie investícií do viacerých rôznych aktív na zníženie rizika",
-      "c) Nákup len akcií technologických firiem",
-      "d) Krátkodobé obchodovanie s cieľom rýchleho zisku"
+      {
+        "originalLetter": "a",
+        "text": "Sústreďovanie investícií do jedného aktíva s najvyšším výnosom"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Rozdelenie investícií do viacerých rôznych aktív na zníženie rizika"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nákup len akcií technologických firiem"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Krátkodobé obchodovanie s cieľom rýchleho zisku"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -610,9 +1258,18 @@
   {
     "question": "Počas držania akumulačného ( accumulating ) investičného fondu",
     "options": [
-      "a) nemusím daniť zisky",
-      "b) musím daniť zisky",
-      "c) môžem daniť zisky"
+      {
+        "originalLetter": "a",
+        "text": "nemusím daniť zisky"
+      },
+      {
+        "originalLetter": "b",
+        "text": "musím daniť zisky"
+      },
+      {
+        "originalLetter": "c",
+        "text": "môžem daniť zisky"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": true
@@ -620,10 +1277,22 @@
   {
     "question": "Čo je to dividenda?",
     "options": [
-      "a) podiel na zisku spoločnosti, ktorá je vyplácaná ako odmena za držanie akcie",
-      "b) názov pre daň z predaja akcií alebo fondov",
-      "c) špeciálny typ spoločností zamerané na prerozdeľovanie majetku , s obchodovateľnými akciami na burze",
-      "d) špeciálny typ investície, mierený proti výkonu trhu"
+      {
+        "originalLetter": "a",
+        "text": "podiel na zisku spoločnosti, ktorá je vyplácaná ako odmena za držanie akcie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "názov pre daň z predaja akcií alebo fondov"
+      },
+      {
+        "originalLetter": "c",
+        "text": "špeciálny typ spoločností zamerané na prerozdeľovanie majetku , s obchodovateľnými akciami na burze"
+      },
+      {
+        "originalLetter": "d",
+        "text": "špeciálny typ investície, mierený proti výkonu trhu"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -631,42 +1300,87 @@
   {
     "question": "Spôsob investovania, pri ktorom sa používajú požičané peniaze na zvýšenie zisku aj rizika.",
     "options": [
-      "A) Krátkodobé sporenie",
-      "B) Investovanie na páku",
-      "C) Diverzifikácia portfólia",
-      "D) Pasívne investovanie"
+      {
+        "originalLetter": "a",
+        "text": "Krátkodobé sporenie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Investovanie na páku"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Diverzifikácia portfólia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Pasívne investovanie"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Kedy by sme nemali investovať",
     "options": [
-      "A) ak nemáme splatené dlhy",
-      "B) ak máme minimálny príjem",
-      "C) ak nemáme dostatočnú finančnú rezervu"
+      {
+        "originalLetter": "a",
+        "text": "ak nemáme splatené dlhy"
+      },
+      {
+        "originalLetter": "b",
+        "text": "ak máme minimálny príjem"
+      },
+      {
+        "originalLetter": "c",
+        "text": "ak nemáme dostatočnú finančnú rezervu"
+      }
     ],
-    "correctAnswer": "a), b), c)",
+    "correctAnswer": "A, B, C",
     "isMultipleChoice": true
   },
   {
     "question": "Ktoré z uvedených spoločností poskytujú online platformu na investovanie?",
     "options": [
-      "a)XTB",
-      "b)eToro",
-      "c)Orange",
-      "d)Cinemax"
+      {
+        "originalLetter": "a",
+        "text": "XTB"
+      },
+      {
+        "originalLetter": "b",
+        "text": "eToro"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Orange"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Cinemax"
+      }
     ],
-    "correctAnswer": "a), b)",
+    "correctAnswer": "a,b",
     "isMultipleChoice": true
   },
   {
     "question": "Čo platí o investovaní na páku (tzv. „leverage“)?",
     "options": [
-      "A) Investor môže využiť páku aj pri niektorých ETF, aby ovládal väčšiu pozíciu, než reálne vlastní.",
-      "B) Investor používa požičané peniaze, aby mohol investovať väčší objem, než reálne vlastní, čím sa zvyšuje potenciálny zisk aj strata.",
-      "C) Investovanie na páku je úplne bezpečné a zaručuje, že nemôžete prísť o svoje peniaze.",
-      "D) Páka sa používa len pri klasických akciách a nikdy pri derivátoch alebo ETF."
+      {
+        "originalLetter": "a",
+        "text": "Investor môže využiť páku aj pri niektorých ETF, aby ovládal väčšiu pozíciu, než reálne vlastní."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Investor používa požičané peniaze, aby mohol investovať väčší objem, než reálne vlastní, čím sa zvyšuje potenciálny zisk aj strata."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Investovanie na páku je úplne bezpečné a zaručuje, že nemôžete prísť o svoje peniaze."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Páka sa používa len pri klasických akciách a nikdy pri derivátoch alebo ETF."
+      }
     ],
     "correctAnswer": "a), b)",
     "isMultipleChoice": true
@@ -674,9 +1388,18 @@
   {
     "question": "Ako môže investor správne diverzifikovať svoje pasívne investičné portfólio, aby znížil riziko?",
     "options": [
-      "A) Investovať všetky peniaze len do jednej krajiny a jedného sektora s najvyšším výnosom.",
-      "B) Rozdeliť investície medzi rôzne triedy aktív (akcie, dlhopisy, komodity), regióny (USA, svet, rozvíjajúce sa trhy) a sektory.",
-      "C) Nakúpiť len akcie technologických firiem, pretože majú najvyšší potenciál rastu."
+      {
+        "originalLetter": "a",
+        "text": "Investovať všetky peniaze len do jednej krajiny a jedného sektora s najvyšším výnosom."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Rozdeliť investície medzi rôzne triedy aktív (akcie, dlhopisy, komodity), regióny (USA, svet, rozvíjajúce sa trhy) a sektory."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nakúpiť len akcie technologických firiem, pretože majú najvyšší potenciál rastu."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -684,10 +1407,22 @@
   {
     "question": "Po koľkých rokoch držania akcií alebo fondov už nemusíte platiť daň zo zisku?",
     "options": [
-      "a) Po 6 mesiacoch",
-      "b) Po 1 roku",
-      "c) Po 3 rokoch",
-      "d) Nikdy – daň sa platí vždy"
+      {
+        "originalLetter": "a",
+        "text": "Po 6 mesiacoch"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Po 1 roku"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Po 3 rokoch"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Nikdy – daň sa platí vždy"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -695,10 +1430,22 @@
   {
     "question": "Čo znamená skratka ACC pri ETF?",
     "options": [
-      "a) Accredited - certifikovaný fond",
-      "b) Accumulating - akumulačný fond, ktorý reinvestuje dividendy",
-      "c) Accessible - prístupný pre všetkých",
-      "d) Accelerated - zrýchlený rast"
+      {
+        "originalLetter": "a",
+        "text": "Accredited - certifikovaný fond"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Accumulating - akumulačný fond, ktorý reinvestuje dividendy"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Accessible - prístupný pre všetkých"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Accelerated - zrýchlený rast"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -706,10 +1453,22 @@
   {
     "question": "Aká investícia je najrizikovejšia?",
     "options": [
-      "a) Dlhopis",
-      "b) Investovanie do jednej akcie s pákou",
-      "c) ETF fond",
-      "d) Investovanie do jednej akcie"
+      {
+        "originalLetter": "a",
+        "text": "Dlhopis"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Investovanie do jednej akcie s pákou"
+      },
+      {
+        "originalLetter": "c",
+        "text": "ETF fond"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Investovanie do jednej akcie"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -717,9 +1476,18 @@
   {
     "question": "Čo je typické pre day tradera?",
     "options": [
-      "a) Plánuje investície na desiatky rokov",
-      "b) Obchoduje v priebehu jedného (obchodného) dňa",
-      "c) Investuje len do nehnuteľností"
+      {
+        "originalLetter": "a",
+        "text": "Plánuje investície na desiatky rokov"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Obchoduje v priebehu jedného (obchodného) dňa"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Investuje len do nehnuteľností"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -727,10 +1495,22 @@
   {
     "question": "aky typ investovania je investovanie do akcii?",
     "options": [
-      "a)aktivne",
-      "b)pasivne",
-      "c)multiplikativne",
-      "d)asociativne"
+      {
+        "originalLetter": "a",
+        "text": "aktivne"
+      },
+      {
+        "originalLetter": "b",
+        "text": "pasivne"
+      },
+      {
+        "originalLetter": "c",
+        "text": "multiplikativne"
+      },
+      {
+        "originalLetter": "d",
+        "text": "asociativne"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -738,21 +1518,45 @@
   {
     "question": "Aký je hlavný rozdiel medzi aktívne a pasívne manažovanými investičnými fondmi?",
     "options": [
-      "a) Aktívne fondy kopírujú trhový index, pasívne sa ho snažia prekonať.",
-      "b) Aktívne fondy sa snažia prekonať trh, pasívne ho len kopírujú.",
-      "c) Pasívne fondy majú vyššie poplatky ako aktívne.",
-      "d) Aktívne fondy nikdy nevyplácajú dividendy."
+      {
+        "originalLetter": "a",
+        "text": "Aktívne fondy kopírujú trhový index, pasívne sa ho snažia prekonať."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Aktívne fondy sa snažia prekonať trh, pasívne ho len kopírujú."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Pasívne fondy majú vyššie poplatky ako aktívne."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Aktívne fondy nikdy nevyplácajú dividendy."
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "B",
     "isMultipleChoice": false
   },
   {
     "question": "Čo si vieme predstaviť pod pojmom S&P 500",
     "options": [
-      "A) Index, ktorý sleduje vývoj 500 najväčších spoločností obchodovaných na amerických burzách",
-      "B) Fond, ktorý investuje do technologických spoločností v USA",
-      "C) Kryptomena",
-      "D) Daňový systém v USA, ktorý zabezpečuje daň dividendov"
+      {
+        "originalLetter": "a",
+        "text": "Index, ktorý sleduje vývoj 500 najväčších spoločností obchodovaných na amerických burzách"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Fond, ktorý investuje do technologických spoločností v USA"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Kryptomena"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Daňový systém v USA, ktorý zabezpečuje daň dividendov"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -760,10 +1564,22 @@
   {
     "question": "Ktorý z nasledujúcich poplatkov sa NEVZŤAHUJE na investovanie do podielových fondov?",
     "options": [
-      "A) Poplatok za vstup do fondu",
-      "B) Poplatok za správu alebo riadenie fondu",
-      "C) Poplatok zo zisku",
-      "D) Poplatok za poistenie vkladu"
+      {
+        "originalLetter": "a",
+        "text": "Poplatok za vstup do fondu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Poplatok za správu alebo riadenie fondu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Poplatok zo zisku"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Poplatok za poistenie vkladu"
+      }
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": false
@@ -771,10 +1587,22 @@
   {
     "question": "Čo znamená skratka ETF v oblasti investovania?",
     "options": [
-      "a) Electronic Transfer Fee",
-      "b) Exchange Traded Fund",
-      "c) Economic Trust Fund",
-      "d) Exchange Tax Fee"
+      {
+        "originalLetter": "a",
+        "text": "Electronic Transfer Fee"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Exchange Traded Fund"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Economic Trust Fund"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Exchange Tax Fee"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -782,10 +1610,22 @@
   {
     "question": "Aký je priemerný počet reakcií na pracovnú ponuku v oblasti informačných technológií?",
     "options": [
-      "A) 4",
-      "B) 5",
-      "C) 6",
-      "D) 7"
+      {
+        "originalLetter": "a",
+        "text": "4"
+      },
+      {
+        "originalLetter": "b",
+        "text": "5"
+      },
+      {
+        "originalLetter": "c",
+        "text": "6"
+      },
+      {
+        "originalLetter": "d",
+        "text": "7"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -793,42 +1633,87 @@
   {
     "question": "Ako vytvoriť silný profil na LinkedIn ?",
     "options": [
-      "A) Vyplniť všetky sekcie",
-      "B) Vyplniť len minimálne informácie",
-      "C) Vyplniť iba potrebné informácie",
-      "D) Nepoužívať profilovú fotografiu"
+      {
+        "originalLetter": "a",
+        "text": "Vyplniť všetky sekcie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Vyplniť len minimálne informácie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Vyplniť iba potrebné informácie"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Nepoužívať profilovú fotografiu"
+      }
     ],
-    "correctAnswer": "a)",
+    "correctAnswer": "c)",
     "isMultipleChoice": false
   },
   {
     "question": "Majú osobné záujmy a koníčky vplyv na váš životopis (CV)?",
     "options": [
-      "A) Nie, len zaberajú miesto, ktoré by malo patriť pracovným skúsenostiam.",
-      "B) Áno, môžu odhaliť vašu osobnosť a zručnosti, napríklad tímovú spoluprácu.",
-      "C) Nie, nemajú žiadny význam, pokiaľ priamo nesúvisia s pracovnou pozíciou.",
-      "D) Áno, ukazujú vašu kreativitu a môžu zaujať zamestnávateľa."
+      {
+        "originalLetter": "a",
+        "text": "Nie, len zaberajú miesto, ktoré by malo patriť pracovným skúsenostiam."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Áno, môžu odhaliť vašu osobnosť a zručnosti, napríklad tímovú spoluprácu."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nie, nemajú žiadny význam, pokiaľ priamo nesúvisia s pracovnou pozíciou."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Áno, ukazujú vašu kreativitu a môžu zaujať zamestnávateľa."
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Čo určite nedávať do životopisu?",
     "options": [
-      "A) PSČ (Poštové smerovacie číslo)",
-      "B) Emailovú adresu",
-      "C) Celý dátum narodenia",
-      "D) Telefónne číslo"
+      {
+        "originalLetter": "a",
+        "text": "PSČ (Poštové smerovacie číslo)"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Emailovú adresu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Celý dátum narodenia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Telefónne číslo"
+      }
     ],
-    "correctAnswer": "a), c)",
+    "correctAnswer": "A, C",
     "isMultipleChoice": true
   },
   {
     "question": "Ako sa vola slovensky startup na tvorbu cv?",
     "options": [
-      "a) canva,",
-      "b) visualcv,",
-      "c) kickresume"
+      {
+        "originalLetter": "a",
+        "text": "canva,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "visualcv,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "kickresume"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -836,32 +1721,68 @@
   {
     "question": "Mal by mladý človek dávať do životopisu každú nadobudnutú pracovnú skúsenosť ?",
     "options": [
-      "A) Určite áno, každá pracovná skusenoť je dôležitá.",
-      "B) Áno, je to ukazovateľ nebojácnosti do roboty, prácu s ľudmi či motivácia sa učit niečo nové.",
-      "C) Nie, nemal by písať žiadne pracovné skúsenosti ktoré sa nezhodouju s naplňom práce na ktorú sa uchádza.",
-      "D) Nie, netreba písať žiadne pracovné skúsenosti."
+      {
+        "originalLetter": "a",
+        "text": "Určite áno, každá pracovná skusenoť je dôležitá."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Áno, je to ukazovateľ nebojácnosti do roboty, prácu s ľudmi či motivácia sa učit niečo nové."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nie, nemal by písať žiadne pracovné skúsenosti ktoré sa nezhodouju s naplňom práce na ktorú sa uchádza."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Nie, netreba písať žiadne pracovné skúsenosti."
+      }
     ],
-    "correctAnswer": "a), b)",
+    "correctAnswer": "A,B",
     "isMultipleChoice": true
   },
   {
     "question": "Ako najlepšie prezentovať svoje IT projekty v životopise?",
     "options": [
-      "a) Uviesť názov, krátky popis a použité technológie",
-      "b) Pridať odkaz na demo alebo repozitár (napr. GitHub)",
-      "c) Zdôrazniť svoj prínos v tíme",
-      "d) Opísať celý zdrojový kód"
+      {
+        "originalLetter": "a",
+        "text": "Uviesť názov, krátky popis a použité technológie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pridať odkaz na demo alebo repozitár (napr. GitHub)"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zdôrazniť svoj prínos v tíme"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Opísať celý zdrojový kód"
+      }
     ],
-    "correctAnswer": "a), b), c)",
+    "correctAnswer": "a,b,c",
     "isMultipleChoice": true
   },
   {
     "question": "Ktorá sekcia na vašom LinkedIn profile slúži ako \"profesionálna vizitka\" (alebo \"titulok\"), okamžite informuje návštevníkov o tom, kto ste a čo robíte, a zároveň je kľúčová pre vyhľadávanie recruitermi?",
     "options": [
-      "a) Sekcia \"Vzdelanie\" (Education).",
-      "b) Vaše \"Motto\" (Headline), ktoré sa zobrazuje hneď pod vaším menom.",
-      "c) Sekcia \"Odporúčania\" (Recommendations).",
-      "d) Zoznam vašich \"Záujmov\" (Interests), kde sledujete firmy a influencerov."
+      {
+        "originalLetter": "a",
+        "text": "Sekcia \"Vzdelanie\" (Education)."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Vaše \"Motto\" (Headline), ktoré sa zobrazuje hneď pod vaším menom."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Sekcia \"Odporúčania\" (Recommendations)."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Zoznam vašich \"Záujmov\" (Interests), kde sledujete firmy a influencerov."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -869,10 +1790,22 @@
   {
     "question": "Aký je hlavný dôvod, prečo je dôležité prispôsobiť životopis pre každú konkrétnu pracovnú pozíciu?",
     "options": [
-      "a) Pretože personalisti nemajú radi, keď vidia ten istý dokument viac ako raz.",
-      "b) Maximalizovať šancu, že kľúčové slová z ponuky práce prejdú cez automatizovaný systém (ATS).",
-      "c) Aby bol životopis dlhší a vyzeral pôsobivejšie.",
-      "d) Pretože každá žiadosť vyžaduje iný farebný dizajn."
+      {
+        "originalLetter": "a",
+        "text": "Pretože personalisti nemajú radi, keď vidia ten istý dokument viac ako raz."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Maximalizovať šancu, že kľúčové slová z ponuky práce prejdú cez automatizovaný systém (ATS)."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Aby bol životopis dlhší a vyzeral pôsobivejšie."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Pretože každá žiadosť vyžaduje iný farebný dizajn."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -880,10 +1813,22 @@
   {
     "question": "Aká je najvačšia chyba v životopise?",
     "options": [
-      "a) Vypísané osobné údaje",
-      "b) Fotka",
-      "c) Gramatické chyby",
-      "d) Prvá brigáda"
+      {
+        "originalLetter": "a",
+        "text": "Vypísané osobné údaje"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Fotka"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Gramatické chyby"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Prvá brigáda"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -891,9 +1836,18 @@
   {
     "question": "Čo je potrebné robiť preto, aby ste patrili medzi “Top 1%” tvorcov na platforme LinkedIn?",
     "options": [
-      "a) mať zaujímavý profil",
-      "b) mat veľa odporúčaní",
-      "c) byť aktívny"
+      {
+        "originalLetter": "a",
+        "text": "mať zaujímavý profil"
+      },
+      {
+        "originalLetter": "b",
+        "text": "mat veľa odporúčaní"
+      },
+      {
+        "originalLetter": "c",
+        "text": "byť aktívny"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -901,10 +1855,22 @@
   {
     "question": "Ktorá z nasledujúcich formulácií v životopise pôsobí najpresvedčivejšie?",
     "options": [
-      "A) „Bol som zodpovedný za prácu trojčlenného tímu“",
-      "B) „Viedol som trojčlenný tím a mal som na starosti rôzne úlohy podľa potreby.“",
-      "C) „Viedol som trojčlenný tím, ktorý zvýšil produktivitu o 12 % za 3 mesiace“",
-      "D) „Pracoval som v trojčlennom tíme a môj tím prosperoval“"
+      {
+        "originalLetter": "a",
+        "text": "„Bol som zodpovedný za prácu trojčlenného tímu“"
+      },
+      {
+        "originalLetter": "b",
+        "text": "„Viedol som trojčlenný tím a mal som na starosti rôzne úlohy podľa potreby.“"
+      },
+      {
+        "originalLetter": "c",
+        "text": "„Viedol som trojčlenný tím, ktorý zvýšil produktivitu o 12 % za 3 mesiace“"
+      },
+      {
+        "originalLetter": "d",
+        "text": "„Pracoval som v trojčlennom tíme a môj tím prosperoval“"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": true
@@ -912,21 +1878,45 @@
   {
     "question": "Na ktorých z nasledujúcich webových stránok si môžu ľudia hľadať prácu?",
     "options": [
-      "a) Profesia",
-      "b) LinkedIn",
-      "c) Booking",
-      "d) Cinemax"
+      {
+        "originalLetter": "a",
+        "text": "Profesia"
+      },
+      {
+        "originalLetter": "b",
+        "text": "LinkedIn"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Booking"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Cinemax"
+      }
     ],
-    "correctAnswer": "a), b)",
+    "correctAnswer": "a,b",
     "isMultipleChoice": true
   },
   {
     "question": "Aký typ životopisu je preferovaný?",
     "options": [
-      "a) vertikálny",
-      "b) všeobecne orientovaný",
-      "c) projektovo orientovaný",
-      "d) horizontálny"
+      {
+        "originalLetter": "a",
+        "text": "vertikálny"
+      },
+      {
+        "originalLetter": "b",
+        "text": "všeobecne orientovaný"
+      },
+      {
+        "originalLetter": "c",
+        "text": "projektovo orientovaný"
+      },
+      {
+        "originalLetter": "d",
+        "text": "horizontálny"
+      }
     ],
     "correctAnswer": "a), c)",
     "isMultipleChoice": true
@@ -934,10 +1924,22 @@
   {
     "question": "Kde všade treba zverejniť svoj životopis?",
     "options": [
-      "a)LinkedIn",
-      "b)nástenka na firme",
-      "c)Profesia.sk",
-      "d)úrad práce"
+      {
+        "originalLetter": "a",
+        "text": "LinkedIn"
+      },
+      {
+        "originalLetter": "b",
+        "text": "nástenka na firme"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Profesia.sk"
+      },
+      {
+        "originalLetter": "d",
+        "text": "úrad práce"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -945,10 +1947,22 @@
   {
     "question": "Čo znamená pojem IT freelancer?",
     "options": [
-      "A) IT stážista, ktorý pracuje zadarmo pre firmu",
-      "B) IT pracovník, ktorý je natrvalo zamestnaný u jedného zamestnávateľa",
-      "C) Nezávislý IT odborník, ktorý pracuje na projektoch pre rôznych klientov",
-      "D) Štátom certifikovaný IT technik"
+      {
+        "originalLetter": "a",
+        "text": "IT stážista, ktorý pracuje zadarmo pre firmu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "IT pracovník, ktorý je natrvalo zamestnaný u jedného zamestnávateľa"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nezávislý IT odborník, ktorý pracuje na projektoch pre rôznych klientov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Štátom certifikovaný IT technik"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -956,10 +1970,22 @@
   {
     "question": "Čo robí životopis vizuálne atraktívny?",
     "options": [
-      "a) podrobnosti o našom živote",
-      "b) používanie najvyhľadávanejších templatov",
-      "c) použitie farieb",
-      "d) svoju fotku"
+      {
+        "originalLetter": "a",
+        "text": "podrobnosti o našom živote"
+      },
+      {
+        "originalLetter": "b",
+        "text": "používanie najvyhľadávanejších templatov"
+      },
+      {
+        "originalLetter": "c",
+        "text": "použitie farieb"
+      },
+      {
+        "originalLetter": "d",
+        "text": "svoju fotku"
+      }
     ],
     "correctAnswer": "c), d)",
     "isMultipleChoice": true
@@ -967,10 +1993,22 @@
   {
     "question": "Ktoré z nasledujúcich odvetví malo v roku 2021 najmenšiu konkurenciu, meranú ako priemerný počet reakcií na jednu pracovnú ponuku?",
     "options": [
-      "a) Telekomunikácie,",
-      "b) Strojárstvo,",
-      "c) Informačné technológie,",
-      "d) Elektrotechnika a energetika"
+      {
+        "originalLetter": "a",
+        "text": "Telekomunikácie,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Strojárstvo,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Informačné technológie,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Elektrotechnika a energetika"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -978,21 +2016,45 @@
   {
     "question": "Ktora socialna siet je urcena na networking medzi ľudmi, firmami a rekruitermi?",
     "options": [
-      "a) Instagram",
-      "b) Linkedin",
-      "c) Facebook",
-      "d) Strava"
+      {
+        "originalLetter": "a",
+        "text": "Instagram"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Linkedin"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Facebook"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Strava"
+      }
     ],
-    "correctAnswer": "d)",
+    "correctAnswer": "b)",
     "isMultipleChoice": false
   },
   {
     "question": "Prečo sa v životopise odporúča používať bledomodrá farba?",
     "options": [
-      "A) Pretože bledomodrá farba zvyšuje dôveryhodnosť a pôsobí profesionálne.",
-      "B) Pretože bledomodrá farba pomáha životopisu prejsť cez automatické filtre v HR systémoch.",
-      "C) Pretože bledomodrá farba znižuje stres z čítania dlhých textov u personalistov.",
-      "D) Pretože bledomodrá farba sa vníma ako symbol vysokého IQ."
+      {
+        "originalLetter": "a",
+        "text": "Pretože bledomodrá farba zvyšuje dôveryhodnosť a pôsobí profesionálne."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pretože bledomodrá farba pomáha životopisu prejsť cez automatické filtre v HR systémoch."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Pretože bledomodrá farba znižuje stres z čítania dlhých textov u personalistov."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Pretože bledomodrá farba sa vníma ako symbol vysokého IQ."
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1000,9 +2062,18 @@
   {
     "question": "Aký má byť životopis?",
     "options": [
-      "a) Originálny, zapamätateľný a prispôsobený pozícií",
-      "b) Dlhý, podrobný a s čo najviac osobnými informáciami",
-      "c) Písaný neformálne, bez štruktúry"
+      {
+        "originalLetter": "a",
+        "text": "Originálny, zapamätateľný a prispôsobený pozícií"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Dlhý, podrobný a s čo najviac osobnými informáciami"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Písaný neformálne, bez štruktúry"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1010,10 +2081,22 @@
   {
     "question": "Čo by sa z hľadiska ochrany osobných údajov nemalo vyskytovať v životopise?",
     "options": [
-      "a) Záľuby",
-      "b) Celé meno",
-      "c) Celý dátum narodenia",
-      "d) Miesto narodenia"
+      {
+        "originalLetter": "a",
+        "text": "Záľuby"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Celé meno"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Celý dátum narodenia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Miesto narodenia"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": true
@@ -1021,9 +2104,18 @@
   {
     "question": "Aký je prvý krok k tomu, aby sa používateľ na LinkedIn stal viditeľnejším a pôsobil profesionálne?",
     "options": [
-      "a) Začať hneď posielať žiadosti o pripojenie náhodným ľuďom",
-      "b) Vyplniť a optimalizovať svoj profil – pridať profilovú fotku, nadpis, opis a skúsenosti",
-      "c) Písať príspevky bez toho, aby mal dokončený profil"
+      {
+        "originalLetter": "a",
+        "text": "Začať hneď posielať žiadosti o pripojenie náhodným ľuďom"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Vyplniť a optimalizovať svoj profil – pridať profilovú fotku, nadpis, opis a skúsenosti"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Písať príspevky bez toho, aby mal dokončený profil"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1031,10 +2123,22 @@
   {
     "question": "Čo je najdôležitejšie na linkedid profile?",
     "options": [
-      "a) \"Sila profilu\"",
-      "b) Pekné meno",
-      "c) pracovné skúsenosti",
-      "d) vyštudovaná škola"
+      {
+        "originalLetter": "a",
+        "text": "\"Sila profilu\""
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pekné meno"
+      },
+      {
+        "originalLetter": "c",
+        "text": "pracovné skúsenosti"
+      },
+      {
+        "originalLetter": "d",
+        "text": "vyštudovaná škola"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1042,9 +2146,18 @@
   {
     "question": "Vyberte správnu odpoveď: Čomu sa venuje projekt firmy SOFTEC s názvom NFINITY?",
     "options": [
-      "A) Digitálne overenie zákazníka a digitálne podpisovanie pomocou tvárovej biometrie",
-      "B) Vývoju mobilných hier pre virtuálnu realit",
-      "C) Analýze DNA"
+      {
+        "originalLetter": "a",
+        "text": "Digitálne overenie zákazníka a digitálne podpisovanie pomocou tvárovej biometrie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Vývoju mobilných hier pre virtuálnu realit"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Analýze DNA"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1052,10 +2165,22 @@
   {
     "question": "Ktoré technológie spoločnosť SOFTEC typicky využíva vo svojich projektoch?",
     "options": [
-      "a) Angular, TypeScript, .NET a MSSQL",
-      "b) COBOL, Flash Player, MS Paint a Internet Explorer",
-      "c) Python Turtle, Scratch, Excel makrá a PowerPoint animácie",
-      "d) Blender, Unity, Unreal Engine a Adobe Premiere Pro"
+      {
+        "originalLetter": "a",
+        "text": "Angular, TypeScript, .NET a MSSQL"
+      },
+      {
+        "originalLetter": "b",
+        "text": "COBOL, Flash Player, MS Paint a Internet Explorer"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Python Turtle, Scratch, Excel makrá a PowerPoint animácie"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Blender, Unity, Unreal Engine a Adobe Premiere Pro"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1063,10 +2188,22 @@
   {
     "question": "Kolko je roznych foriem pohovoru?",
     "options": [
-      "a) 3,",
-      "b) 4,",
-      "c), 5,",
-      "d) 6"
+      {
+        "originalLetter": "a",
+        "text": "3,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "4,"
+      },
+      {
+        "originalLetter": "c",
+        "text": ", 5,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "6"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1074,10 +2211,22 @@
   {
     "question": "Aká je aktuálna nezamestnanosť na Slovensku?",
     "options": [
-      "a) 5,9%",
-      "b) 4%",
-      "c) 3,8%",
-      "d) 6,5%"
+      {
+        "originalLetter": "a",
+        "text": "5,9%"
+      },
+      {
+        "originalLetter": "b",
+        "text": "4%"
+      },
+      {
+        "originalLetter": "c",
+        "text": "3,8%"
+      },
+      {
+        "originalLetter": "d",
+        "text": "6,5%"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1085,9 +2234,18 @@
   {
     "question": "Na čo si musíte dať pozor pri písaní motivačného listu?",
     "options": [
-      "a) Na gramatické chyby a preklepy",
-      "b) Na dĺžku viet",
-      "c) Na farebný dizajn"
+      {
+        "originalLetter": "a",
+        "text": "Na gramatické chyby a preklepy"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Na dĺžku viet"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Na farebný dizajn"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1095,9 +2253,18 @@
   {
     "question": "Koľko približne času venuje recruiter prvotnému prehliadnutiu životopisu, aby rozhodol, či stojí za detailnejšie preskúmanie?",
     "options": [
-      "a) 6–7 sekúnd",
-      "b) 15–20 sekúnd",
-      "c) 10–15 sekúnd"
+      {
+        "originalLetter": "a",
+        "text": "6–7 sekúnd"
+      },
+      {
+        "originalLetter": "b",
+        "text": "15–20 sekúnd"
+      },
+      {
+        "originalLetter": "c",
+        "text": "10–15 sekúnd"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1105,10 +2272,22 @@
   {
     "question": "Akú maximálnu dĺžku ma mať motivačný list?",
     "options": [
-      "a) 1 stranu",
-      "b) 2 strany",
-      "c) 3 strany",
-      "d) 5 strán"
+      {
+        "originalLetter": "a",
+        "text": "1 stranu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "2 strany"
+      },
+      {
+        "originalLetter": "c",
+        "text": "3 strany"
+      },
+      {
+        "originalLetter": "d",
+        "text": "5 strán"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": true
@@ -1116,10 +2295,22 @@
   {
     "question": "Čo sa hodnotí pri „culture fit“ pohovore?",
     "options": [
-      "a) Technické skúsenosti",
-      "b) Zhodnosť hodnôt, tímová spolupráca a štýl práce",
-      "c) Gramatika odpovedí",
-      "d) Znalosť firemného účtovníctva"
+      {
+        "originalLetter": "a",
+        "text": "Technické skúsenosti"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zhodnosť hodnôt, tímová spolupráca a štýl práce"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Gramatika odpovedí"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Znalosť firemného účtovníctva"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1127,32 +2318,68 @@
   {
     "question": "Čo by mal obsahovať správne pripravený motivačný list?",
     "options": [
-      "a) Mal by mať maximálne 1 stranu",
-      "b) Mal by byť rovnaký pre všetky pracovné ponuky",
-      "c) Mal by byť zladený so životopisom",
-      "d) Je potrebné prispôsobiť ho konkrétnej pracovnej ponuke",
-      "e) Gramatické chyby nevadia, hlavné je obsah"
+      {
+        "originalLetter": "a",
+        "text": "Mal by mať maximálne 1 stranu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Mal by byť rovnaký pre všetky pracovné ponuky"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Mal by byť zladený so životopisom"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Je potrebné prispôsobiť ho konkrétnej pracovnej ponuke"
+      },
+      {
+        "originalLetter": "e",
+        "text": "Gramatické chyby nevadia, hlavné je obsah"
+      }
     ],
-    "correctAnswer": "a), c), d)",
+    "correctAnswer": "a, c, d",
     "isMultipleChoice": true
   },
   {
     "question": "Koľko sekúnd sa recruiter rozhoduje či CV stojí za hlbšie skúmanie?",
     "options": [
-      "A)6-7 sekúnd",
-      "B)10-12 sekúnd",
-      "C)3-5 sekúnd"
+      {
+        "originalLetter": "a",
+        "text": "6-7 sekúnd"
+      },
+      {
+        "originalLetter": "b",
+        "text": "10-12 sekúnd"
+      },
+      {
+        "originalLetter": "c",
+        "text": "3-5 sekúnd"
+      }
     ],
-    "correctAnswer": "a)",
+    "correctAnswer": "A",
     "isMultipleChoice": false
   },
   {
     "question": "V čom firma Softec programuje svoje riešenia?",
     "options": [
-      "a)Java",
-      "b)C#",
-      "c)Python",
-      "d)C++"
+      {
+        "originalLetter": "a",
+        "text": "Java"
+      },
+      {
+        "originalLetter": "b",
+        "text": "C#"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Python"
+      },
+      {
+        "originalLetter": "d",
+        "text": "C++"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": true
@@ -1160,10 +2387,22 @@
   {
     "question": "Ako by sme sa mali pripraviť na pohovor?",
     "options": [
-      "a) Vhodne sa obliecť",
-      "b) Hovoriť iba také veci, ktoré chcú na pohovore počuť a vyhýbať sa negatívnym poznámkam akéhokoľvek typu",
-      "c) Načítať si niečo o firme, do ktorej ideme",
-      "d) Zobudiť sa 5 minut pred pohovorom"
+      {
+        "originalLetter": "a",
+        "text": "Vhodne sa obliecť"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Hovoriť iba také veci, ktoré chcú na pohovore počuť a vyhýbať sa negatívnym poznámkam akéhokoľvek typu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Načítať si niečo o firme, do ktorej ideme"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Zobudiť sa 5 minut pred pohovorom"
+      }
     ],
     "correctAnswer": "a), c)",
     "isMultipleChoice": true
@@ -1171,32 +2410,68 @@
   {
     "question": "Čo predstavuje kľúčovú službu riešenia NFINITY od Softecu?",
     "options": [
-      "a) Overenie identity",
-      "b) Tvorba dát",
-      "c) Tvárová biometria"
-    ],
-    "correctAnswer": "a)",
-    "isMultipleChoice": false
-  },
-  {
-    "question": "Ktorý typ pohovoru je typický tým, že kandidát dostáva sériu rovnakých otázok a hodnotenie je štandardizované podľa kritérií?",
-    "options": [
-      "A) Neštruktúrovaný pohovor",
-      "B) Štruktúrovaný pohovor",
-      "C) Behaviorálny pohovor",
-      "D) Skupinový pohovor"
+      {
+        "originalLetter": "a",
+        "text": "Overenie identity"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Tvorba dát"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Tvárová biometria"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
   },
   {
+    "question": "Ktorý typ pohovoru je typický tým, že kandidát dostáva sériu rovnakých otázok a hodnotenie je štandardizované podľa kritérií?",
+    "options": [
+      {
+        "originalLetter": "a",
+        "text": "Neštruktúrovaný pohovor"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Štruktúrovaný pohovor"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Behaviorálny pohovor"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Skupinový pohovor"
+      }
+    ],
+    "correctAnswer": "c)",
+    "isMultipleChoice": false
+  },
+  {
     "question": "Z akých častí sa neskladá výberové konanie?",
     "options": [
-      "a) Telefonický prescreening",
-      "b) Vedomostný test",
-      "c) Osobnostný test",
-      "d) Osobný pohovor",
-      "e) Linkedin komunikácia"
+      {
+        "originalLetter": "a",
+        "text": "Telefonický prescreening"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Vedomostný test"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Osobnostný test"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Osobný pohovor"
+      },
+      {
+        "originalLetter": "e",
+        "text": "Linkedin komunikácia"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -1209,15 +2484,24 @@
       "C. Meškanie na pohovor",
       "D. Vedomosť o firme zamestnávateľa"
     ],
-    "correctAnswer": "a), c), d)",
+    "correctAnswer": "A, C, D",
     "isMultipleChoice": true
   },
   {
     "question": "Aké otázky sú na pracovnom pohovore nevhodné?",
     "options": [
-      "A) Otázky o predchádzajúcich pracovných skúsenostiach,",
-      "B) Otázky o osobnom živote, ako napríklad rodinný stav alebo plány na rodičovstvo,",
-      "C) Otázky o jazykových a technických zručnostiach"
+      {
+        "originalLetter": "a",
+        "text": "Otázky o predchádzajúcich pracovných skúsenostiach,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Otázky o osobnom živote, ako napríklad rodinný stav alebo plány na rodičovstvo,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Otázky o jazykových a technických zručnostiach"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1225,10 +2509,22 @@
   {
     "question": "Ako najlepšie prezentovať svoje skúsenosti?",
     "options": [
-      "a) Popíšem projekt, úlohu, čo som urobil a aký bol výsledok.",
-      "b) Vyberiem len technológie, ktoré sú požadované a vysvetlím ich princípy.",
-      "c) Zopakujem to, čo je v životopise.",
-      "d) Vyberiem technológie, ktoré ovládam a vysvetlím ich princípy."
+      {
+        "originalLetter": "a",
+        "text": "Popíšem projekt, úlohu, čo som urobil a aký bol výsledok."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Vyberiem len technológie, ktoré sú požadované a vysvetlím ich princípy."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zopakujem to, čo je v životopise."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Vyberiem technológie, ktoré ovládam a vysvetlím ich princípy."
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": true
@@ -1236,10 +2532,22 @@
   {
     "question": "Čo je behaviorálna otázka pri pracovnom pohovore?",
     "options": [
-      "A) Otázka, ktorá zisťuje, aké má uchádzač teoretické znalosti o danej pozícii.",
-      "B) Otázka, ktorá skúma, ako sa uchádzač správal v minulých situáciách, aby sa predpovedalo jeho správanie v budúcnosti.",
-      "C) Otázka, ktorá sa pýta na osobné záujmy a voľnočasové aktivity kandidáta.",
-      "D) Otázka, ktorá testuje rýchlosť a presnosť odpovedí kandidáta pod tlakom."
+      {
+        "originalLetter": "a",
+        "text": "Otázka, ktorá zisťuje, aké má uchádzač teoretické znalosti o danej pozícii."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Otázka, ktorá skúma, ako sa uchádzač správal v minulých situáciách, aby sa predpovedalo jeho správanie v budúcnosti."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Otázka, ktorá sa pýta na osobné záujmy a voľnočasové aktivity kandidáta."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Otázka, ktorá testuje rýchlosť a presnosť odpovedí kandidáta pod tlakom."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1247,10 +2555,22 @@
   {
     "question": "Aké firmy v oblasti telekomunikácie spravuje firma SOFTEC?",
     "options": [
-      "a) Telekom",
-      "b) O2 SK",
-      "c) O2 CZ",
-      "D) Orange"
+      {
+        "originalLetter": "a",
+        "text": "Telekom"
+      },
+      {
+        "originalLetter": "b",
+        "text": "O2 SK"
+      },
+      {
+        "originalLetter": "c",
+        "text": "O2 CZ"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Orange"
+      }
     ],
     "correctAnswer": "všetky",
     "isMultipleChoice": false
@@ -1258,9 +2578,18 @@
   {
     "question": "Ktorá spoločnosť ako prvá začala používať, moderné technológie na vytváranie a spravovanie účtov online",
     "options": [
-      "a) Tatra Banka",
-      "b) VÚB",
-      "c) Slovenská Sporiteľňa"
+      {
+        "originalLetter": "a",
+        "text": "Tatra Banka"
+      },
+      {
+        "originalLetter": "b",
+        "text": "VÚB"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Slovenská Sporiteľňa"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1268,9 +2597,18 @@
   {
     "question": "Aký je univerzálny plán pohovoru ?",
     "options": [
-      "A) Predstavenie, predchádzajúca prax, informácie o pozícii, diskusia, záverečné otázky, ďalšie kroky",
-      "B) Pozeranie prezentácií bez otázok a diskusie",
-      "C) Len testovanie kandidáta bez predstavenia alebo informácií o pozícii"
+      {
+        "originalLetter": "a",
+        "text": "Predstavenie, predchádzajúca prax, informácie o pozícii, diskusia, záverečné otázky, ďalšie kroky"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pozeranie prezentácií bez otázok a diskusie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Len testovanie kandidáta bez predstavenia alebo informácií o pozícii"
+      }
     ],
     "correctAnswer": "А",
     "isMultipleChoice": false
@@ -1278,9 +2616,18 @@
   {
     "question": "Čo zvyčajne nie je pravda o akadémii v Softecu?",
     "options": [
-      "a) zamestnanec dostane prideleného vlastného mentora",
-      "b) zamestnanec je vyhodnený ak nesplní cvičnú úlohu",
-      "c) zamestnanec musí vypracovať cvičnú úlohu"
+      {
+        "originalLetter": "a",
+        "text": "zamestnanec dostane prideleného vlastného mentora"
+      },
+      {
+        "originalLetter": "b",
+        "text": "zamestnanec je vyhodnený ak nesplní cvičnú úlohu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "zamestnanec musí vypracovať cvičnú úlohu"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1293,15 +2640,24 @@
       "c. osobný pohovor",
       "d. osobnostné a predpokladové testy"
     ],
-    "correctAnswer": "a)",
+    "correctAnswer": "a",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorá z nasledujúcich možností najlepšie vystihuje pojem korupcia?",
     "options": [
-      "A) Zneužitie verejnej moci na nezákonné, súkromné ciele",
-      "B) Dodržiavanie etických zásad vo verejnej správe",
-      "C) Poskytovanie pomoci občanom zo štátneho rozpočtu"
+      {
+        "originalLetter": "a",
+        "text": "Zneužitie verejnej moci na nezákonné, súkromné ciele"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Dodržiavanie etických zásad vo verejnej správe"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Poskytovanie pomoci občanom zo štátneho rozpočtu"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1309,10 +2665,22 @@
   {
     "question": "Prečo neexistuje jednotná definícia korupcie?",
     "options": [
-      "a) Lebo je to málo rozšírený jav",
-      "b) Lebo sa spoločensky nepovažuje za problém",
-      "c) Lebo korupčné správanie má rôzne formy a prispôsobuje sa podmienkam",
-      "d) Lebo právny systém ju nerieši"
+      {
+        "originalLetter": "a",
+        "text": "Lebo je to málo rozšírený jav"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Lebo sa spoločensky nepovažuje za problém"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Lebo korupčné správanie má rôzne formy a prispôsobuje sa podmienkam"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Lebo právny systém ju nerieši"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1320,10 +2688,22 @@
   {
     "question": "Čo označuje pojem „únos štátu“ v kontexte korupcie?",
     "options": [
-      "a) Zmena politického režimu",
-      "b) Ovládnutie kľúčových inštitúcií súkromnými záujmami",
-      "c) Krádež štátneho majetku skupinou občanov",
-      "d) Neschopnosť štátu plniť funkcie"
+      {
+        "originalLetter": "a",
+        "text": "Zmena politického režimu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Ovládnutie kľúčových inštitúcií súkromnými záujmami"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Krádež štátneho majetku skupinou občanov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Neschopnosť štátu plniť funkcie"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1331,21 +2711,45 @@
   {
     "question": "Čo znamená korupcia ?",
     "options": [
-      "A) Poctivé správanie.",
-      "B) Porušenie zákonov a etických pravidiel.",
-      "C) Pomoc iným ľuďom bez odmeny.",
-      "D) Dodržiavanie interných smerníc."
+      {
+        "originalLetter": "a",
+        "text": "Poctivé správanie."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Porušenie zákonov a etických pravidiel."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Pomoc iným ľuďom bez odmeny."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Dodržiavanie interných smerníc."
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "c)",
     "isMultipleChoice": false
   },
   {
     "question": "Čo je najčastejším predmetom korupcie?",
     "options": [
-      "A) Finančný prospech",
-      "B) Dobrovoľnícka činnosť",
-      "C) Kultúrne podujatie",
-      "D) Športový výkon"
+      {
+        "originalLetter": "a",
+        "text": "Finančný prospech"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Dobrovoľnícka činnosť"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Kultúrne podujatie"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Športový výkon"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1353,10 +2757,22 @@
   {
     "question": "Ktorý z nasledujúcich príkladov najlepšie vystihuje rodinkárstvo (nepotizmus)?",
     "options": [
-      "a) Prideľovanie zákaziek na základe súťaže",
-      "b) Zamestnávanie príbuzných bez ohľadu na ich kvalifikáciu",
-      "c) Nahlásenie korupcie na polícii",
-      "d) Poskytovanie transparentných grantov"
+      {
+        "originalLetter": "a",
+        "text": "Prideľovanie zákaziek na základe súťaže"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zamestnávanie príbuzných bez ohľadu na ich kvalifikáciu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nahlásenie korupcie na polícii"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Poskytovanie transparentných grantov"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1364,21 +2780,45 @@
   {
     "question": "Predstav si úradníka, ktorý nedostal žiadny úplatok, no pomohol známemu získať zákazku, pretože sa poznajú z minulosti. Oficiálne neporušil žiadny zákon, no jeho správanie vyvoláva pochybnosti o férovosti.\n\nAko by sa tento jav podľa materiálu mohol najpresnejšie označiť?",
     "options": [
-      "A) Podplácanie",
-      "B) Nepriama korupcia",
-      "C) Klientelizmus alebo rodinkárstvo",
-      "D) Neoznámenie trestného činu"
+      {
+        "originalLetter": "a",
+        "text": "Podplácanie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Nepriama korupcia"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Klientelizmus alebo rodinkárstvo"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Neoznámenie trestného činu"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorý pojem najlepšie opisuje „rotáciu zamestnancov“ ako protikorupčné opatrenie?",
     "options": [
-      "a) Odmeňovanie zamestnancov podľa výkonu",
-      "b) Striedanie ľudí na rizikových pozíciách, aby sa znížilo riziko vytvárania pevných korupčných väzieb",
-      "c) Dočasné znižovanie počtu pracovníkov na odboroch",
-      "d) Pravidelná reorganizácia ministerstiev"
+      {
+        "originalLetter": "a",
+        "text": "Odmeňovanie zamestnancov podľa výkonu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Striedanie ľudí na rizikových pozíciách, aby sa znížilo riziko vytvárania pevných korupčných väzieb"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Dočasné znižovanie počtu pracovníkov na odboroch"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Pravidelná reorganizácia ministerstiev"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1386,10 +2826,22 @@
   {
     "question": "Ktorý z nasledujúcich javov možno považovať za neformálnu, spoločensky tolerovanú formu korupcie?",
     "options": [
-      "a) Rodinkárstvo (nepotizmus)",
-      "b) Zneužitie právomoci verejného činiteľa",
-      "c) Pranie špinavých peňazí",
-      "d) Verejné obstarávanie"
+      {
+        "originalLetter": "a",
+        "text": "Rodinkárstvo (nepotizmus)"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zneužitie právomoci verejného činiteľa"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Pranie špinavých peňazí"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Verejné obstarávanie"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": true
@@ -1397,10 +2849,22 @@
   {
     "question": "Ktorý orgán je v SR primárne gestorom odhaľovania a vyšetrovania trestných činov prijímania úplatku, podplácania a nepriamej korupcie?",
     "options": [
-      "A) Úrad špeciálnej prokuratúry (USP).",
-      "B) Národná kriminálna agentúra (NAKA) Prezídia Policajného zboru.",
-      "C) Ministerstvo spravodlivosti.",
-      "D) Štátny notársky úrad."
+      {
+        "originalLetter": "a",
+        "text": "Úrad špeciálnej prokuratúry (USP)."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Národná kriminálna agentúra (NAKA) Prezídia Policajného zboru."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Ministerstvo spravodlivosti."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Štátny notársky úrad."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1408,32 +2872,68 @@
   {
     "question": "Ktoré tvrdenie najlepšie vystihuje podvod pri verejnom obstarávaní ako formu korupcie?",
     "options": [
-      "a) Porušenie rozpočtovej disciplíny bez osobného prospechu",
-      "b) Zvýhodnenie určitého uchádzača výmenou za úplatok alebo inú výhodu",
-      "c) Vyhlásenie súťaže s príliš vysokou cenou",
-      "d) Odmietnutie ponuky s najnižšou cenou"
+      {
+        "originalLetter": "a",
+        "text": "Porušenie rozpočtovej disciplíny bez osobného prospechu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zvýhodnenie určitého uchádzača výmenou za úplatok alebo inú výhodu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Vyhlásenie súťaže s príliš vysokou cenou"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Odmietnutie ponuky s najnižšou cenou"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktoré z nasledujúcich javov možno považovať za formu korupcie?",
     "options": [
-      "A) Transparentné verejné obstarávanie",
-      "B) Klientelizmus a rodinkárstvo",
-      "C) Verejná kontrola hospodárenia",
-      "D) Dodržiavanie etického kódexu"
+      {
+        "originalLetter": "a",
+        "text": "Transparentné verejné obstarávanie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Klientelizmus a rodinkárstvo"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Verejná kontrola hospodárenia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Dodržiavanie etického kódexu"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktoré opatrenie môže najviac prispieť k znižovaniu korupcie vo verejnej správe?",
     "options": [
-      "a) Obmedzenie prístupu verejnosti k informáciám",
-      "b) Zavedenie transparentných výberových konaní a zverejňovanie zmlúv",
-      "c) Zvyšovanie počtu administratívnych úradov",
-      "d) Prideľovanie zákaziek bez výberového konania"
+      {
+        "originalLetter": "a",
+        "text": "Obmedzenie prístupu verejnosti k informáciám"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Zavedenie transparentných výberových konaní a zverejňovanie zmlúv"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zvyšovanie počtu administratívnych úradov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Prideľovanie zákaziek bez výberového konania"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -1441,10 +2941,22 @@
   {
     "question": "Prečo je korupcia nebezpečná pre spoločnosť?",
     "options": [
-      "a) Spomaľuje rast cien",
-      "b) Znižuje dôveru ľudí v štátne inštitúcie a spravodlivosť",
-      "c) Zvyšuje kvalitu verejných služieb",
-      "d) Posilňuje transparentnosť"
+      {
+        "originalLetter": "a",
+        "text": "Spomaľuje rast cien"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Znižuje dôveru ľudí v štátne inštitúcie a spravodlivosť"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zvyšuje kvalitu verejných služieb"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Posilňuje transparentnosť"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -1452,10 +2964,22 @@
   {
     "question": "Ktorý z nasledujúcich prístupov patrí medzi účinné spôsoby prevencie korupcie v štátnej správe?(1 odpoveď)",
     "options": [
-      "a) Zvyšovanie transparentnosti a verejnej kontroly",
-      "b) Obmedzenie prístupu občanov k informáciám",
-      "c) Zavedenie anonymného rozhodovania úradníkov",
-      "d) Utajovanie verejných obstarávaní"
+      {
+        "originalLetter": "a",
+        "text": "Zvyšovanie transparentnosti a verejnej kontroly"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Obmedzenie prístupu občanov k informáciám"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zavedenie anonymného rozhodovania úradníkov"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Utajovanie verejných obstarávaní"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1463,9 +2987,18 @@
   {
     "question": "Kto je to whistleblower?",
     "options": [
-      "a) ten, kto úplatok prijíma",
-      "b) ten, kto korupciu nahlási",
-      "c) ten, kto úplatok dáva"
+      {
+        "originalLetter": "a",
+        "text": "ten, kto úplatok prijíma"
+      },
+      {
+        "originalLetter": "b",
+        "text": "ten, kto korupciu nahlási"
+      },
+      {
+        "originalLetter": "c",
+        "text": "ten, kto úplatok dáva"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1473,9 +3006,18 @@
   {
     "question": "Ktoré z tvrdení popisujú volebnú korupciu?",
     "options": [
-      "a) Poskytnutie alebo sľúbenie úplatku osobe oprávnenej voliť",
-      "b) Ide o trestný čin páchaný iba výlučne počas komunálnych volieb",
-      "c) Vzťahuje sa len na právnické osoby"
+      {
+        "originalLetter": "a",
+        "text": "Poskytnutie alebo sľúbenie úplatku osobe oprávnenej voliť"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Ide o trestný čin páchaný iba výlučne počas komunálnych volieb"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Vzťahuje sa len na právnické osoby"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1483,31 +3025,64 @@
   {
     "question": "Ktorá z nasledujúcich situácií nepredstavuje príklad korupcie?",
     "options": [
-      "a) Úradník prijme finančnú odmenu za urýchlenie vybavenia žiadosti.",
-      "b) Lekár prijme dar od pacienta výmenou za lepšiu zdravotnú starostlivosť.",
-      "c) Poslanec hlasuje za návrh zákona po tom, ako mu podnikateľ ponúkne výhodu.",
-      "d) Úradník prijme poďakovanie v podobe ďakovného listu za kvalitne odvedenú prácu."
+      {
+        "originalLetter": "a",
+        "text": "Úradník prijme finančnú odmenu za urýchlenie vybavenia žiadosti."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Lekár prijme dar od pacienta výmenou za lepšiu zdravotnú starostlivosť."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Poslanec hlasuje za návrh zákona po tom, ako mu podnikateľ ponúkne výhodu."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Úradník prijme poďakovanie v podobe ďakovného listu za kvalitne odvedenú prácu."
+      }
     ],
-    "correctAnswer": "d)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Akú povinnosť majú zamestnávatelia nad určitý počet zamestnancov (napr. nad 50) v súvislosti s ochranou oznamovateľov?",
     "options": [
-      "a) Povinne zverejňovať identitu všetkých oznamovateľov vo výročnej správe",
-      "b) Poskytovať oznamovateľom platené voľno v trvaní jedného roka",
-      "c) Zaviesť interný systém preverovania oznámení a určiť zodpovednú osobu",
-      "d) Automaticky zvýšiť plat každému, kto podá oznámenie."
+      {
+        "originalLetter": "a",
+        "text": "Povinne zverejňovať identitu všetkých oznamovateľov vo výročnej správe"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Poskytovať oznamovateľom platené voľno v trvaní jedného roka"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Zaviesť interný systém preverovania oznámení a určiť zodpovednú osobu"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Automaticky zvýšiť plat každému, kto podá oznámenie."
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorá z nasledujúcich situácií je príkladom korupcie?",
     "options": [
-      "A) Študent poďakuje učiteľke kvetmi na konci roka.",
-      "B) Úradník prijme peniaze, aby vybavil žiadosť mimo poradia.",
-      "C) Občan slušne požiada o rýchle vybavenie svojej žiadosti."
+      {
+        "originalLetter": "a",
+        "text": "Študent poďakuje učiteľke kvetmi na konci roka."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Úradník prijme peniaze, aby vybavil žiadosť mimo poradia."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Občan slušne požiada o rýchle vybavenie svojej žiadosti."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1515,10 +3090,22 @@
   {
     "question": "Čo je to \"biely kôň\" v kontexte korupcie a finančných podvodov?",
     "options": [
-      "a) Osoba, ktorá nahlasuje korupciu na políciu",
-      "b) Osoba, ktorá formálne vystupuje v podvodoch, ale v skutočnosti nekoná a slúži len ako kryt",
-      "c) Úradník, ktorý sa vzdá svojej funkcie kvôli korupcii",
-      "d) Nezávislý kontrolór vo verejnej správe"
+      {
+        "originalLetter": "a",
+        "text": "Osoba, ktorá nahlasuje korupciu na políciu"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Osoba, ktorá formálne vystupuje v podvodoch, ale v skutočnosti nekoná a slúži len ako kryt"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Úradník, ktorý sa vzdá svojej funkcie kvôli korupcii"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Nezávislý kontrolór vo verejnej správe"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1526,10 +3113,22 @@
   {
     "question": "Ktorý z nasledujúcich príkladov najlepšie ilustruje tzv. \"malú korupciu\" v každodennom živote?",
     "options": [
-      "a) Politik prideľuje štátne zákazky spriazneným firmám bez súťaže",
-      "b) Občan dá lekárovi malý darček za prednostné ošetrenie",
-      "c) Podnikateľ ovplyvní výsledok športovej súťaže úplatkom",
-      "d) Úradník zamestná príbuzného na pozíciu bez výberového konania"
+      {
+        "originalLetter": "a",
+        "text": "Politik prideľuje štátne zákazky spriazneným firmám bez súťaže"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Občan dá lekárovi malý darček za prednostné ošetrenie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Podnikateľ ovplyvní výsledok športovej súťaže úplatkom"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Úradník zamestná príbuzného na pozíciu bez výberového konania"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1537,10 +3136,22 @@
   {
     "question": "Ktorý pojem Trestný zákon definuje ako „vec alebo iné plnenie majetkovej či nemajetkovej povahy, na ktoré nie je právny nárok“?",
     "options": [
-      "A) Majetok",
-      "B) Odmena",
-      "C) Úplatok",
-      "D) Dar"
+      {
+        "originalLetter": "a",
+        "text": "Majetok"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Odmena"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Úplatok"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Dar"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1548,10 +3159,22 @@
   {
     "question": "Čo označuje pojem „biely kôň“ v prenesenom význame?",
     "options": [
-      "a) Osobu, ktorá sa stará o kone na farme",
-      "b) Osobu, ktorá je nastrčená, aby zakryla skutočných páchateľov",
-      "c) Prezývku pre výnimočne rýchleho jazdca",
-      "d) Symbol šťastia v ľudových poverách"
+      {
+        "originalLetter": "a",
+        "text": "Osobu, ktorá sa stará o kone na farme"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Osobu, ktorá je nastrčená, aby zakryla skutočných páchateľov"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Prezývku pre výnimočne rýchleho jazdca"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Symbol šťastia v ľudových poverách"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1559,11 +3182,20 @@
   {
     "question": "Kto môže byť poskytovateľom licencie podľa Autorského zákona?",
     "options": [
-      "A) Len právnická osoba",
-      "B) Autor, dedič alebo osoba vykonávajúca majetkové práva k dielu",
-      "C) Každý používateľ, ktorý má kópiu diela"
+      {
+        "originalLetter": "a",
+        "text": "Len právnická osoba"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Autor, dedič alebo osoba vykonávajúca majetkové práva k dielu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Každý používateľ, ktorý má kópiu diela"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
@@ -1580,10 +3212,22 @@
   {
     "question": "Kto je za bežných okolností nositeľom majetkových autorských práv k dielu?",
     "options": [
-      "a) Štát, ak dielo vzniklo na území SR",
-      "b) Ktokoľvek, kto dielo legálne stiahne alebo zakúpi",
-      "c) Inštitúcia, v ktorej autor pracuje alebo študuje",
-      "d) Fyzická osoba, ktorá dielo vytvorila"
+      {
+        "originalLetter": "a",
+        "text": "Štát, ak dielo vzniklo na území SR"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Ktokoľvek, kto dielo legálne stiahne alebo zakúpi"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Inštitúcia, v ktorej autor pracuje alebo študuje"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Fyzická osoba, ktorá dielo vytvorila"
+      }
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": false
@@ -1591,21 +3235,45 @@
   {
     "question": "Čo znamená, že licencia je „verejná licencia“ (open/public licence)?",
     "options": [
-      "a) Udeľuje sa exkluzívne jednej osobe, ktorá ju potom môže predávať ďalej",
-      "b) Ide o licenciu, ktorá povoľuje prístup, opakované použitie a šírenie diela s minimálnymi alebo žiadnymi obmedzeniami",
-      "c) Znamená, že dielo už nie je chránené autorským právom",
-      "d) Udeľuje sa len na komerčné použitie"
+      {
+        "originalLetter": "a",
+        "text": "Udeľuje sa exkluzívne jednej osobe, ktorá ju potom môže predávať ďalej"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Ide o licenciu, ktorá povoľuje prístup, opakované použitie a šírenie diela s minimálnymi alebo žiadnymi obmedzeniami"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Znamená, že dielo už nie je chránené autorským právom"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Udeľuje sa len na komerčné použitie"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Medzi výhody verejných licencií pre autorov patrí?",
     "options": [
-      "A) Umožňuje komerčným firmám vlastniť autorské práva namiesto autora.",
-      "B) Umožňujú autorovi jednoducho určiť, aké práva si ponechá a aké poskytne verejnosti",
-      "C) Verejná licencia zaručuje, že dielo sa automaticky stane verejným vlastníctvom po zverejnení.",
-      "D) Zabraňuje autorovi kedykoľvek stiahnuť dielo z verejného priestoru."
+      {
+        "originalLetter": "a",
+        "text": "Umožňuje komerčným firmám vlastniť autorské práva namiesto autora."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Umožňujú autorovi jednoducho určiť, aké práva si ponechá a aké poskytne verejnosti"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Verejná licencia zaručuje, že dielo sa automaticky stane verejným vlastníctvom po zverejnení."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Zabraňuje autorovi kedykoľvek stiahnuť dielo z verejného priestoru."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1613,10 +3281,22 @@
   {
     "question": "Čo znamená licenčná podmienka \"ND\" (NoDerivs), ktorú môžeme vidieť napríklad pri licencii CC BY-NC-ND?",
     "options": [
-      "a) Dielo je možné používať iba na nekomerčné účely.",
-      "b) Pri použití diela musí byť vždy uvedený autor.",
-      "c) Dielo nie je možné upravovať, spracovať ani z neho tvoriť odvodené diela.",
-      "d) Prípadné odvodené diela musia byť zdieľané pod rovnakou licenciou."
+      {
+        "originalLetter": "a",
+        "text": "Dielo je možné používať iba na nekomerčné účely."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pri použití diela musí byť vždy uvedený autor."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Dielo nie je možné upravovať, spracovať ani z neho tvoriť odvodené diela."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Prípadné odvodené diela musia byť zdieľané pod rovnakou licenciou."
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1624,10 +3304,22 @@
   {
     "question": "Výhody verejných licencií sú:",
     "options": [
-      "a) jednoduché a dostupné",
-      "b) štandardizované",
-      "c) vždy spoplatnené",
-      "d) s lokálnym dosahom"
+      {
+        "originalLetter": "a",
+        "text": "jednoduché a dostupné"
+      },
+      {
+        "originalLetter": "b",
+        "text": "štandardizované"
+      },
+      {
+        "originalLetter": "c",
+        "text": "vždy spoplatnené"
+      },
+      {
+        "originalLetter": "d",
+        "text": "s lokálnym dosahom"
+      }
     ],
     "correctAnswer": "a), b)",
     "isMultipleChoice": true
@@ -1635,9 +3327,18 @@
   {
     "question": "Sú výstupy generované umelou inteligenciou automaticky chránené autorským právom?",
     "options": [
-      "a) Áno, autorské právo získava používateľ, ktorý zadal prompt.",
-      "b) Áno, autorské právo automaticky a vždy patrí spoločnosti, ktorá vyvinula daný model umelej inteligencie.",
-      "c) Nie, pre autorskú ochranu sa vyžaduje aby dielo bolo vytvorené človekom. Samotný výstup AI bez dostatočného a kreatívneho ľudského vkladu zvyčajne nie je chránený."
+      {
+        "originalLetter": "a",
+        "text": "Áno, autorské právo získava používateľ, ktorý zadal prompt."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Áno, autorské právo automaticky a vždy patrí spoločnosti, ktorá vyvinula daný model umelej inteligencie."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Nie, pre autorskú ochranu sa vyžaduje aby dielo bolo vytvorené človekom. Samotný výstup AI bez dostatočného a kreatívneho ľudského vkladu zvyčajne nie je chránený."
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1645,21 +3346,45 @@
   {
     "question": "Ktorá z nasledujúcich možností nepatrí medzi náležitosti pravidelnej licenčnej zmluvy?",
     "options": [
-      "A) Určenie spôsobu použitia diela",
-      "B) Odmena za poskytnutie licencie (ak nie je dohodnuté bezodplatne)",
-      "C) Vyhlásenie licencora o tom, že dielo nikdy nebude ďalej upravovať",
-      "D) Rozsah a trvanie licencie"
+      {
+        "originalLetter": "a",
+        "text": "Určenie spôsobu použitia diela"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Odmena za poskytnutie licencie (ak nie je dohodnuté bezodplatne)"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Vyhlásenie licencora o tom, že dielo nikdy nebude ďalej upravovať"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Rozsah a trvanie licencie"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "b)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktorá z nasledujúcich možností nie je verejná licencia?",
     "options": [
-      "a) Apache License 2.0",
-      "b) MIT License",
-      "c) Microsoft Public License (Ms-PL)",
-      "d) Adobe End User License Agreement (EULA)"
+      {
+        "originalLetter": "a",
+        "text": "Apache License 2.0"
+      },
+      {
+        "originalLetter": "b",
+        "text": "MIT License"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Microsoft Public License (Ms-PL)"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Adobe End User License Agreement (EULA)"
+      }
     ],
     "correctAnswer": "d)",
     "isMultipleChoice": false
@@ -1667,9 +3392,18 @@
   {
     "question": "Keď hovoríme o tom, že licencie sú neodvolateľné, tak hovoríme o tom, že?",
     "options": [
-      "a) je dielo raz vydané pod verejnou licenciou, tak podmienky platia navždy pre už získané kópie",
-      "b) pri zmene licencie sa automaticky zmenia podmienky pre už získané kópie",
-      "c) autor si sám vyberie či sa zmenia podmienky pre už získané kópie pri zmene licencie"
+      {
+        "originalLetter": "a",
+        "text": "je dielo raz vydané pod verejnou licenciou, tak podmienky platia navždy pre už získané kópie"
+      },
+      {
+        "originalLetter": "b",
+        "text": "pri zmene licencie sa automaticky zmenia podmienky pre už získané kópie"
+      },
+      {
+        "originalLetter": "c",
+        "text": "autor si sám vyberie či sa zmenia podmienky pre už získané kópie pri zmene licencie"
+      }
     ],
     "correctAnswer": "a)",
     "isMultipleChoice": false
@@ -1677,9 +3411,18 @@
   {
     "question": "Ktorý z nasledovných scenárov najlepšie ukazuje situáciu, keď je dielo zamestnaneckým dielom a poskytovanie verejnej licencie si vyžaduje stanovisko zamestnávateľa?",
     "options": [
-      "A) Profesor vytvorí výučbový materiál vo voľnom čase mimo pracovných povinností; dielo nezaujíma zamestnávateľ.",
-      "B) Výskumník vytvorí odbornú štúdiu v rámci svojej pracovnej zmluvy pre univerzitu; univerzita ako zamestnávateľ má právo udeliť verejnú licenciu.",
-      "C) Študent voľne publikoval svoj blog pod licenciou voľne bez viazanosti zamestnaneckého vzťahu."
+      {
+        "originalLetter": "a",
+        "text": "Profesor vytvorí výučbový materiál vo voľnom čase mimo pracovných povinností; dielo nezaujíma zamestnávateľ."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Výskumník vytvorí odbornú štúdiu v rámci svojej pracovnej zmluvy pre univerzitu; univerzita ako zamestnávateľ má právo udeliť verejnú licenciu."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Študent voľne publikoval svoj blog pod licenciou voľne bez viazanosti zamestnaneckého vzťahu."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1687,21 +3430,45 @@
   {
     "question": "Aké sú pravidlá pre použitie verejnej licencie na spôsoby použitia, ktoré v čase uzatvorenia licencie ešte nie sú známe?",
     "options": [
-      "a) Verejnú licenciu nemožno udeliť na spôsoby použitia, ktoré v čase uzatvorenia nie sú známe",
-      "b) Verejná licencia sa vzťahuje aj na spôsoby použitia, ktoré v budúcnosti vzniknú - toto je výnimka z klasického pravidla licenčných zmlúv",
-      "c) Autor musí dodatočne schváliť každý nový spôsob použitia",
-      "d) Platí len pre technologicky známe spôsoby použitia v rámci EÚ"
+      {
+        "originalLetter": "a",
+        "text": "Verejnú licenciu nemožno udeliť na spôsoby použitia, ktoré v čase uzatvorenia nie sú známe"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Verejná licencia sa vzťahuje aj na spôsoby použitia, ktoré v budúcnosti vzniknú - toto je výnimka z klasického pravidla licenčných zmlúv"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Autor musí dodatočne schváliť každý nový spôsob použitia"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Platí len pre technologicky známe spôsoby použitia v rámci EÚ"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Prečo voľné licencie väčšinou vyžadujú, aby si uviedol odkiaľ dielo je a kto ho vytvoril?",
     "options": [
-      "a) Lebo tým získaš autorské práva na dielo",
-      "b) Lebo bez uvedenia zdroja dielo neplatí ako oficiálne",
-      "c) Lebo je to základná podmienka, ktorá rešpektuje autora aj keď dielo používaš zadarmo",
-      "d) Lebo tak dielo môžeš vlastniť"
+      {
+        "originalLetter": "a",
+        "text": "Lebo tým získaš autorské práva na dielo"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Lebo bez uvedenia zdroja dielo neplatí ako oficiálne"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Lebo je to základná podmienka, ktorá rešpektuje autora aj keď dielo používaš zadarmo"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Lebo tak dielo môžeš vlastniť"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1709,12 +3476,24 @@
   {
     "question": "Aký je hlavný rozdiel medzi open-source a freeware licenciou?",
     "options": [
-      "A) Open-source znamená, že program je zadarmo, freeware nie.",
-      "B) Freeware dovoľuje úpravu zdrojového kódu, open-source nie.",
-      "C) Open-source dovoľuje prístup a úpravu zdrojového kódu, freeware zvyčajne nie.",
-      "D) Freeware je určený len pre výučbové účely."
+      {
+        "originalLetter": "a",
+        "text": "Open-source znamená, že program je zadarmo, freeware nie."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Freeware dovoľuje úpravu zdrojového kódu, open-source nie."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Open-source dovoľuje prístup a úpravu zdrojového kódu, freeware zvyčajne nie."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Freeware je určený len pre výučbové účely."
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
@@ -1725,38 +3504,74 @@
       "c, periodikum",
       "d, matematické vzorce"
     ],
-    "correctAnswer": "a), c)",
+    "correctAnswer": "a, c",
     "isMultipleChoice": true
   },
   {
     "question": "Ktoré tvrdenie najlepšie vystihuje podmienky použitia verejnej licencie (napr. Creative Commons) podľa slovenského autorského práva?",
     "options": [
-      "A) Verejnú licenciu môže udeliť ktokoľvek, kto má k dielu prístup, ak tým podporí jeho otvorené zdieľanie.",
-      "B) Verejná licencia je záväzná len vtedy, ak ju potvrdí organizácia kolektívnej správy práv.",
-      "C) Verejnú licenciu môže udeliť iba ten, kto je nositeľom majetkových autorských práv k dielu, a licencia platí bez potreby individuálneho súhlasu používateľov.",
-      "D) Verejné licencie sú právne platné len pri softvéri, nie pri textoch, obrázkoch alebo databázach."
+      {
+        "originalLetter": "a",
+        "text": "Verejnú licenciu môže udeliť ktokoľvek, kto má k dielu prístup, ak tým podporí jeho otvorené zdieľanie."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Verejná licencia je záväzná len vtedy, ak ju potvrdí organizácia kolektívnej správy práv."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Verejnú licenciu môže udeliť iba ten, kto je nositeľom majetkových autorských práv k dielu, a licencia platí bez potreby individuálneho súhlasu používateľov."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Verejné licencie sú právne platné len pri softvéri, nie pri textoch, obrázkoch alebo databázach."
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktoré z nasledujúcich diel sa zvyčajne nepovažuje za zamestnanecké dielo?",
     "options": [
-      "A) Logo vytvorené dizajnérom na základe pracovnej zmluvy",
-      "B) Kód programu napísaný interným vývojárom v práci",
-      "C) Esej napísaná študentom pre školský projekt mimo pracovného pomeru",
-      "D) Marketingová kampaň vytvorená zamestnancom podľa zadania zamestnávateľa"
+      {
+        "originalLetter": "a",
+        "text": "Logo vytvorené dizajnérom na základe pracovnej zmluvy"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Kód programu napísaný interným vývojárom v práci"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Esej napísaná študentom pre školský projekt mimo pracovného pomeru"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Marketingová kampaň vytvorená zamestnancom podľa zadania zamestnávateľa"
+      }
     ],
-    "correctAnswer": "c)",
+    "correctAnswer": "a)",
     "isMultipleChoice": false
   },
   {
     "question": "Ktoré z nasledujúcich diel nemôže byť predmetom licencie podľa slovenského autorského práva?",
     "options": [
-      "A) Hudobný album",
-      "B) Počítačový program",
-      "C) Výsledok generovaný umelou inteligenciou",
-      "D) Audiovizuálny záznam"
+      {
+        "originalLetter": "a",
+        "text": "Hudobný album"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Počítačový program"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Výsledok generovaný umelou inteligenciou"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Audiovizuálny záznam"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1764,22 +3579,49 @@
   {
     "question": "Ktoré tvrdenie o verejnej licencii Creative Commons je pravdivé?",
     "options": [
-      "A) Autor sa vzdáva všetkých práv",
-      "B) Autor stanovuje podmienky, za ktorých môžu iní jeho dielo používať",
-      "C) Autorské právo prechádza na používateľa",
-      "D) Licencia platí len 1 rok",
-      "E) Je možné ju používať iba na nekomerčné diela"
+      {
+        "originalLetter": "a",
+        "text": "Autor sa vzdáva všetkých práv"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Autor stanovuje podmienky, za ktorých môžu iní jeho dielo používať"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Autorské právo prechádza na používateľa"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Licencia platí len 1 rok"
+      },
+      {
+        "originalLetter": "e",
+        "text": "Je možné ju používať iba na nekomerčné diela"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "e)",
     "isMultipleChoice": false
   },
   {
     "question": "Čím sa verejná licencia najviac líši od „klasickej“ licenčnej zmluvy?",
     "options": [
-      "A) Verejná licencia sa uzatvára vždy len ústne.",
-      "B) Pri verejnej licencii autor dopredu stanoví podmienky pre neurčitý okruh osôb, nie pre jedného konkrétneho nadobúdateľa.",
-      "C) Klasická licenčná zmluva sa môže týkať len nekomerčného použitia.",
-      "D) Klasická licenčná zmluva sa môže uzatvoriť iba na softvér."
+      {
+        "originalLetter": "a",
+        "text": "Verejná licencia sa uzatvára vždy len ústne."
+      },
+      {
+        "originalLetter": "b",
+        "text": "Pri verejnej licencii autor dopredu stanoví podmienky pre neurčitý okruh osôb, nie pre jedného konkrétneho nadobúdateľa."
+      },
+      {
+        "originalLetter": "c",
+        "text": "Klasická licenčná zmluva sa môže týkať len nekomerčného použitia."
+      },
+      {
+        "originalLetter": "d",
+        "text": "Klasická licenčná zmluva sa môže uzatvoriť iba na softvér."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false
@@ -1787,9 +3629,18 @@
   {
     "question": "Ktoré tvrdenie najlepšie vystihuje rozdiel medzi štandardnou a verejnou licenciou?",
     "options": [
-      "a) Pri štandardnej licencii autor často nevie, kto používa jeho dielo,",
-      "b) Verejná licencia sa uzatvára samotným použitím diela používateľom,",
-      "c) Štandardná licencia povoľuje použitie diela len na nekomerčné účely."
+      {
+        "originalLetter": "a",
+        "text": "Pri štandardnej licencii autor často nevie, kto používa jeho dielo,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Verejná licencia sa uzatvára samotným použitím diela používateľom,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Štandardná licencia povoľuje použitie diela len na nekomerčné účely."
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": true
@@ -1797,10 +3648,22 @@
   {
     "question": "Medzi výhody verejných licencií patrí:",
     "options": [
-      "A) Zvyšovanie právnej neistoty,",
-      "B) Nemožnosť úprav a remakov,",
-      "C) Jednoduché a štandardizované podmienky použitia,",
-      "D) Nutnosť vypracovať individuálnu zmluvu pri každom použití"
+      {
+        "originalLetter": "a",
+        "text": "Zvyšovanie právnej neistoty,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Nemožnosť úprav a remakov,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Jednoduché a štandardizované podmienky použitia,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Nutnosť vypracovať individuálnu zmluvu pri každom použití"
+      }
     ],
     "correctAnswer": "c)",
     "isMultipleChoice": false
@@ -1808,20 +3671,41 @@
   {
     "question": "Čo je príkladom použitia diela s minimálnym hospodárskym významom (výnimka)?",
     "options": [
-      "A) Sťahovanie filmu z nelegálnej stránky,",
-      "B) Použitie krátkej ukážky diela v televíznych správach,",
-      "C) Predaj tlačených kópií cudzieho diela,",
-      "D) Vytvorenie reklamného videa s cudzou hudbou"
+      {
+        "originalLetter": "a",
+        "text": "Sťahovanie filmu z nelegálnej stránky,"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Použitie krátkej ukážky diela v televíznych správach,"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Predaj tlačených kópií cudzieho diela,"
+      },
+      {
+        "originalLetter": "d",
+        "text": "Vytvorenie reklamného videa s cudzou hudbou"
+      }
     ],
-    "correctAnswer": "b)",
+    "correctAnswer": "d)",
     "isMultipleChoice": false
   },
   {
     "question": "Čo sa stane po tom, ako acquirer odošle transakciu do schémy?",
     "options": [
-      "A) Schéma pripraví mesačný výpis pre klienta",
-      "B) Schéma presmeruje transakciu k issuerovi na autorizáciu",
-      "C) Schéma vráti peniaze obchodníkovi"
+      {
+        "originalLetter": "a",
+        "text": "Schéma pripraví mesačný výpis pre klienta"
+      },
+      {
+        "originalLetter": "b",
+        "text": "Schéma presmeruje transakciu k issuerovi na autorizáciu"
+      },
+      {
+        "originalLetter": "c",
+        "text": "Schéma vráti peniaze obchodníkovi"
+      }
     ],
     "correctAnswer": "b)",
     "isMultipleChoice": false

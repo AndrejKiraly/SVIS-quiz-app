@@ -54,7 +54,25 @@ function isPureNumber(str) {
 }
 
 /**
+ * Extract original letter identifier from an option string
+ * E.g., "a) Text" -> "a", "b)Text" -> "b"
+ */
+function extractOriginalLetter(optionText) {
+  const match = optionText.match(/^([a-eA-E])\)/);
+  return match ? match[1].toLowerCase() : null;
+}
+
+/**
+ * Remove letter prefix from option text
+ * E.g., "a) Text" -> "Text", "b)Text" -> "Text"
+ */
+function removeLetterPrefix(optionText) {
+  return optionText.replace(/^[a-eA-E]\)\s*/, '').trim();
+}
+
+/**
  * Parse answer options from the Možnosti field
+ * Returns array of objects: [{originalLetter: 'a', text: 'Option text'}, ...]
  * Handles both multi-line options and single-line options with patterns like "a) text b) text"
  */
 function parseOptions(optionsText) {
@@ -68,26 +86,31 @@ function parseOptions(optionsText) {
     // Check if lines start with letter patterns
     const hasLetterPattern = options.every(opt => /^[a-z]\)/i.test(opt));
     if (hasLetterPattern) {
-      return options;
+      return options.map(opt => ({
+        originalLetter: extractOriginalLetter(opt),
+        text: removeLetterPrefix(opt)
+      }));
     }
   }
 
   // Second try: Single line with patterns like "a) text b) text" or "a)text b)text"
-  // Split by pattern: space (or nothing) followed by letter and closing parenthesis
-  const singleLinePattern = /\s*([a-dA-D])\)\s*/;
+  // Also handles "d)Claude e)Gemini" where there's no space before the next letter
+  const singleLinePattern = /([a-eA-E])\)/;
 
   if (singleLinePattern.test(optionsText)) {
-    // Split using lookahead to keep the letter markers
-    options = optionsText.split(/\s+(?=[a-dA-D]\))/).map(opt => opt.trim()).filter(opt => opt.length > 0);
+    // Most aggressive: split right before EACH letter followed by )
+    // This handles all cases: "a)X b)Y", "a) X b) Y", "a)X1 b)Y2", and "d)X e)Y"
+    const parts = optionsText.split(/(?=[a-eA-E]\))/);
+    options = parts
+      .map(opt => opt.trim())
+      .filter(opt => opt.length > 0 && /^[a-eA-E]\)/.test(opt));
 
-    // If still only one option, try more aggressive split
-    if (options.length <= 1) {
-      // Split right before each letter followed by )
-      const parts = optionsText.split(/(?=[a-dA-D]\))/);
-      options = parts.map(opt => opt.trim()).filter(opt => opt.length > 0 && /^[a-dA-D]\)/.test(opt));
+    if (options.length > 1) {
+      return options.map(opt => ({
+        originalLetter: extractOriginalLetter(opt),
+        text: removeLetterPrefix(opt)
+      }));
     }
-
-    return options;
   }
 
   // Third try: Options separated by commas (like "Instagram, Linkedin, Facebook")
@@ -96,10 +119,13 @@ function parseOptions(optionsText) {
 
     // Only use comma split if we don't have letter patterns
     if (commaSplit.length > 1 && !commaSplit[0].match(/^[a-dA-D]\)/)) {
-      // Add letter prefixes a), b), c), d)
+      // Assign letter prefixes a), b), c), d) as original letters
       return commaSplit.map((opt, idx) => {
         const letter = String.fromCharCode(97 + idx); // a, b, c, d
-        return `${letter}) ${opt}`;
+        return {
+          originalLetter: letter,
+          text: opt
+        };
       });
     }
   }
@@ -138,29 +164,62 @@ function extractAnswerIdentifiers(correctAnswer) {
     return uniqueMatches.join(', ');
   }
 
-  // If no matches found with parentheses, try to find just letters
-  const letterMatches = correctAnswer.match(/[a-d]/gi);
-  if (letterMatches && letterMatches.length > 0) {
-    // Return unique letters only
-    const uniqueLetters = [...new Set(letterMatches.map(l => l.toLowerCase()))];
-    return uniqueLetters.map(l => l + ')').join(', ');
+  // If no matches found with parentheses, return empty string
+  // This allows text-based answers to be mapped to letters via mapTextAnswerToLetter
+  return '';
+}
+
+/**
+ * Map text answer to letter based on options
+ * E.g., "Linkedin" with options [{originalLetter: 'b', text: 'Linkedin'}, ...] -> "b)"
+ * Returns the ORIGINAL letter from CSV, not position-based letter
+ */
+function mapTextAnswerToLetter(textAnswer, options) {
+  if (!options || options.length === 0) return null;
+
+  const cleanAnswer = textAnswer.trim().toLowerCase();
+
+  for (let i = 0; i < options.length; i++) {
+    const option = options[i];
+
+    // Handle both object format {originalLetter, text} and string format
+    if (typeof option === 'object' && option.text) {
+      const optionText = option.text.toLowerCase().trim();
+
+      if (optionText === cleanAnswer || optionText.includes(cleanAnswer)) {
+        // Return the ORIGINAL letter from CSV
+        return option.originalLetter + ')';
+      }
+    }
   }
 
-  // Return original if no pattern found
-  return correctAnswer.trim();
+  return null;
 }
 
 /**
  * Normalize correct answer format
  */
-function normalizeCorrectAnswer(correctAnswer) {
+function normalizeCorrectAnswer(correctAnswer, options) {
   if (!correctAnswer) return '';
 
-  // First, try to extract just the identifiers
+  // First, try to extract letter identifiers (like "a)", "b)")
   const extracted = extractAnswerIdentifiers(correctAnswer);
 
-  // Remove extra spaces and normalize
-  return extracted.trim();
+  // If we found letter patterns, use them
+  if (extracted && /[a-e]\)/i.test(extracted)) {
+    return extracted.trim();
+  }
+
+  // Otherwise, try to map text answer to letter based on options
+  if (options && options.length > 0) {
+    const mapped = mapTextAnswerToLetter(correctAnswer, options);
+    if (mapped) {
+      return mapped;
+    }
+  }
+
+  // Fallback: return original
+  return correctAnswer.trim();
 }
 
 /**
@@ -253,7 +312,7 @@ async function convertCSVToJSON() {
     const questionObj = {
       question: questionText,
       options: options,
-      correctAnswer: normalizeCorrectAnswer(correctAnswer),
+      correctAnswer: normalizeCorrectAnswer(correctAnswer, options),
       isMultipleChoice: isMultipleChoice(correctAnswer)
     };
 

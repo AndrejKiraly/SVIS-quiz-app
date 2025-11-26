@@ -1,6 +1,6 @@
 # SVIS Quiz App
 
-A responsive quiz application built with plain HTML, CSS, JavaScript, and Bootstrap 5. The app loads questions from a CSV file, filters them based on criteria, and presents them in a randomized, interactive quiz format.
+A responsive quiz application built with plain HTML, CSS, JavaScript, and Bootstrap 5. The app loads questions from a CSV file, filters them based on criteria, and presents them in a randomized, interactive quiz format. link: https://svis-quiz-app.onrender.com/
 
 ## Features
 
@@ -291,4 +291,4 @@ For issues or questions, please check the `BUILD_PLAN.md` file for detailed impl
 
 ---
 
-**Developed for SVIS Course** | Built with ❤️ using vanilla JavaScript
+**Developed for SVIS Course** 
