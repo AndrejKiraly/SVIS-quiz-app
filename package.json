@@ -3,9 +3,14 @@
   "version": "1.0.0",
   "description": "Quiz application with questions from CSV",
   "scripts": {
-    "convert": "node scripts/csv-to-json.js"
+    "convert": "node scripts/csv-to-json.js",
+    "build": "node scripts/csv-to-json.js",
+    "start": "npx http-server -p $PORT"
   },
   "keywords": ["quiz", "education"],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
 }
