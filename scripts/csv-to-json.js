@@ -4,9 +4,9 @@ const readline = require('readline');
 
 /**
  * CSV to JSON Converter for Quiz App
- * Adapted for "Zadané otázky" CSV format with embedded options
+ * Adapted for new CSV format (Column based options)
  */
-const INPUT_CSV = path.join(__dirname, '..', 'Zadané otázky - otázky.csv');
+const INPUT_CSV = path.join(__dirname, '..', 'SVIS_Skuska_PT.csv');
 const OUTPUT_JSON = path.join(__dirname, '..', 'questions.json');
 
 /**
@@ -91,17 +91,38 @@ function extractAllLetters(text) {
       const letter = trimmed.charAt(0).toLowerCase();
       letters.push(letter);
     }
-    // Check if segment ends with a single letter (after splitting by ) or ,)
-    // This handles cases like "some text b" where b) was split
-    else if (/\s[a-eA-E]$/.test(trimmed)) {
-      const letter = trimmed.charAt(trimmed.length - 1).toLowerCase();
-      letters.push(letter);
-    }
   }
 
   // Remove duplicates and sort
   const unique = [...new Set(letters)];
   return unique.sort();
+}
+
+/**
+ * Get options from columns 2-6 (for SVIS_Skuska_PT.csv format)
+ */
+function getOptionsFromRow(fields) {
+  const options = [];
+  const optionIndices = [2, 3, 4, 5, 6];
+  const defaultLetters = ['a', 'b', 'c', 'd', 'e'];
+
+  optionIndices.forEach((colIndex, i) => {
+    if (fields[colIndex] && fields[colIndex].trim().length > 0) {
+      const rawText = fields[colIndex].trim();
+      let letter = extractOriginalLetter(rawText);
+
+      if (!letter) {
+        letter = defaultLetters[i];
+      }
+
+      options.push({
+        originalLetter: letter,
+        text: cleanOptionText(rawText)
+      });
+    }
+  });
+
+  return options;
 }
 
 /**
@@ -226,9 +247,8 @@ async function convertCSVToJSON() {
   let skippedCount = 0;
   let includedCount = 0;
 
-  console.log('Starting CSV to JSON conversion...');
+  console.log('Starting CSV to JSON conversion (New Format)...');
   console.log(`Reading from: ${INPUT_CSV}`);
-  console.log('Format: "Zadané otázky" with embedded options');
 
   const fileStream = fs.createReadStream(INPUT_CSV);
   const rl = readline.createInterface({
@@ -254,44 +274,30 @@ async function convertCSVToJSON() {
     const fields = parseCSVLine(buffer);
     buffer = '';
 
-    // Skip header row
-    if (lineNumber === 1) {
-      console.log('Skipping header line...');
+    // SVIS_Skuska_PT.csv Structure:
+    // 0: Question Text
+    // 2: Option A
+    // 3: Option B
+    // 4: Option C
+    // 5: Option D
+    // 6: Option E
+    // 8: Correct Answer
+
+    if (fields.length < 9) {
+       if(fields.length < 1 || !fields[0]) {
+         continue;
+       }
+    }
+
+    const questionText = fields[0];
+    const correctAnswerRaw = fields[8];
+
+    if (!questionText) {
       continue;
     }
 
-    // "Zadané otázky" CSV Structure:
-    // 0: Timestamp
-    // 1: Vaše ID
-    // 2: Prednáška
-    // 3: Otázka (Question Text)
-    // 4: Možnosti (Options - all in one field)
-    // 5: Správna odpoveď (Correct Answer)
-    // 6: Poznámka (Note)
-
-    if (fields.length < 6) {
-      // Skip lines that are too short
-      continue;
-    }
-
-    const questionText = fields[3]; // Column 3 is question
-    const optionsText = fields[4];   // Column 4 is options
-    const correctAnswerRaw = fields[5]; // Column 5 is correct answer
-    const note = fields[6];          // Column 6 is poznámka
-
-    if (!questionText || !optionsText) {
-      // Skip empty questions
-      continue;
-    }
-
-    // Filter by poznámka field - must be a pure number
-    if (!note || !isPureNumber(note)) {
-      skippedCount++;
-      continue;
-    }
-
-    // Parse options from single text field
-    const options = parseOptionsFromText(optionsText);
+    // Extract options from columns 2-6
+    const options = getOptionsFromRow(fields);
 
     if (options.length === 0) {
       console.log(`Line ${lineNumber}: Skipping - no options found for "${questionText.substring(0, 30)}..."`);
