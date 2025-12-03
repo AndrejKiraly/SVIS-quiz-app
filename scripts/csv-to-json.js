@@ -4,9 +4,9 @@ const readline = require('readline');
 
 /**
  * CSV to JSON Converter for Quiz App
- * Adapted for new CSV format (Column based options)
+ * Adapted for "Zadané otázky" CSV format with embedded options
  */
-const INPUT_CSV = path.join(__dirname, '..', 'SVIS_Skuska_PT.csv');
+const INPUT_CSV = path.join(__dirname, '..', 'Zadané otázky - otázky.csv');
 const OUTPUT_JSON = path.join(__dirname, '..', 'questions.json');
 
 /**
@@ -40,6 +40,13 @@ function parseCSVLine(line) {
 }
 
 /**
+ * Check if string is a pure number
+ */
+function isPureNumber(str) {
+  return /^\d+$/.test(str.trim());
+}
+
+/**
  * Remove letter prefix from text
  * E.g., "a) Text" -> "Text", "A) Text" -> "Text"
  */
@@ -48,8 +55,9 @@ function cleanOptionText(text) {
 }
 
 /**
- * Extract original letter identifier if present
+ * Extract original letter identifier if present (single letter from start)
  * E.g., "a) Text" -> "a"
+ * Used for parsing individual options
  */
 function extractOriginalLetter(text) {
   const match = text.match(/^([a-eA-E])\)/);
@@ -57,34 +65,98 @@ function extractOriginalLetter(text) {
 }
 
 /**
- * NEW: Parse options from specific columns (2,3,4,5,6)
+ * Extract ALL letter identifiers from answer string
+ * E.g., "a), b), d)" -> ["a", "b", "d"]
+ * E.g., "A,C" -> ["a", "c"]
+ * E.g., "a) Text, b) More text" -> ["a", "b"]
+ * E.g., "a) Bratislava" -> ["a"] (not ["a", "b"])
  */
-function getOptionsFromRow(fields) {
+function extractAllLetters(text) {
+  if (!text) return [];
+
+  const letters = [];
+
+  // Strategy: Split by ), and , to get answer segments
+  const segments = text.split(/[),]/);
+
+  for (const segment of segments) {
+    const trimmed = segment.trim();
+
+    // Check if segment is just a single letter a-e or A-E
+    if (/^[a-eA-E]$/.test(trimmed)) {
+      letters.push(trimmed.toLowerCase());
+    }
+    // Check if segment starts with the letter pattern (e.g., "a Text")
+    else if (/^[a-eA-E]\s/.test(trimmed)) {
+      const letter = trimmed.charAt(0).toLowerCase();
+      letters.push(letter);
+    }
+    // Check if segment ends with a single letter (after splitting by ) or ,)
+    // This handles cases like "some text b" where b) was split
+    else if (/\s[a-eA-E]$/.test(trimmed)) {
+      const letter = trimmed.charAt(trimmed.length - 1).toLowerCase();
+      letters.push(letter);
+    }
+  }
+
+  // Remove duplicates and sort
+  const unique = [...new Set(letters)];
+  return unique.sort();
+}
+
+/**
+ * Parse options from a single text field
+ * Handles formats like:
+ * - "a) Option1, b) Option2, c) Option3"
+ * - "a)Option1 b)Option2 c)Option3"
+ * - Multi-line options
+ */
+function parseOptionsFromText(optionsText) {
+  if (!optionsText) return [];
+
   const options = [];
-  // Indices for Options A, B, C, D, E in the new CSV structure
-  const optionIndices = [2, 3, 4, 5, 6]; 
-  // Corresponding default letters if prefixes are missing
-  const defaultLetters = ['a', 'b', 'c', 'd', 'e'];
 
-  optionIndices.forEach((colIndex, i) => {
-    // Check if column exists and is not empty
-    if (fields[colIndex] && fields[colIndex].trim().length > 0) {
-      const rawText = fields[colIndex].trim();
-      
-      // Try to find existing letter prefix (e.g. "a) ...")
-      let letter = extractOriginalLetter(rawText);
-      
-      // If no prefix found (e.g. option is just "1"), assign based on column position
-      if (!letter) {
-        letter = defaultLetters[i];
+  // First try: Split by newlines (for multi-line format)
+  let lines = optionsText.split(/\n+/).map(opt => opt.trim()).filter(opt => opt.length > 0);
+
+  // If we have multiple lines with letter patterns, use them
+  if (lines.length > 1 && lines.every(line => /^[a-eA-E]\)/.test(line))) {
+    return lines.map(line => {
+      const letter = extractOriginalLetter(line);
+      return {
+        originalLetter: letter || 'a',
+        text: cleanOptionText(line)
+      };
+    });
+  }
+
+  // Second try: Single line with patterns like "a) text, b) text" or "a)text b)text"
+  const singleText = lines.join(' ').trim();
+
+  // Split right before each letter followed by )
+  const segments = singleText.split(/(?=[a-eA-E]\))/);
+
+  segments.forEach(segment => {
+    const trimmed = segment.trim();
+    if (trimmed.length > 0 && /^[a-eA-E]\)/.test(trimmed)) {
+      const letter = extractOriginalLetter(trimmed);
+      if (letter) {
+        options.push({
+          originalLetter: letter,
+          text: cleanOptionText(trimmed)
+        });
       }
-
-      options.push({
-        originalLetter: letter,
-        text: cleanOptionText(rawText) // Store text without "a)" prefix
-      });
     }
   });
+
+  // Third try: If no letter patterns found, split by comma and assign letters
+  if (options.length === 0 && singleText.includes(',')) {
+    const parts = singleText.split(',').map(p => p.trim()).filter(p => p.length > 0);
+    return parts.map((text, idx) => ({
+      originalLetter: String.fromCharCode(97 + idx), // a, b, c, d, e
+      text: text
+    }));
+  }
 
   return options;
 }
@@ -122,23 +194,26 @@ function mapTextAnswerToLetter(textAnswer, options) {
 
 /**
  * Normalize correct answer format
+ * Handles both single and multiple correct answers
  */
 function normalizeCorrectAnswer(correctAnswer, options) {
   if (!correctAnswer) return '';
 
-  // 1. If the answer column explicitly contains a letter prefix (e.g., "b) Text"), use that letter.
-  const extractedLetter = extractOriginalLetter(correctAnswer);
-  if (extractedLetter) {
-    return extractedLetter + ')';
+  // 1. Try to extract all letters from the answer string
+  const letters = extractAllLetters(correctAnswer);
+
+  if (letters.length > 0) {
+    // Return formatted as "a), b), c)"
+    return letters.map(l => l + ')').join(', ');
   }
 
-  // 2. If no letter found (e.g. answer is "Text" or "1"), map the text to the option letters.
+  // 2. If no letters found (e.g. answer is "Text" or "LinkedIn"), map text to option letters
   const mapped = mapTextAnswerToLetter(correctAnswer, options);
   if (mapped) {
     return mapped;
   }
 
-  // Fallback
+  // Fallback: return original
   return correctAnswer.trim();
 }
 
@@ -151,8 +226,9 @@ async function convertCSVToJSON() {
   let skippedCount = 0;
   let includedCount = 0;
 
-  console.log('Starting CSV to JSON conversion (New Format)...');
+  console.log('Starting CSV to JSON conversion...');
   console.log(`Reading from: ${INPUT_CSV}`);
+  console.log('Format: "Zadané otázky" with embedded options');
 
   const fileStream = fs.createReadStream(INPUT_CSV);
   const rl = readline.createInterface({
@@ -178,34 +254,44 @@ async function convertCSVToJSON() {
     const fields = parseCSVLine(buffer);
     buffer = '';
 
-    // NEW CSV Structure Mapping:
-    // 0: Question Text
-    // 2: Option A
-    // 3: Option B
-    // 4: Option C
-    // 5: Option D
-    // 6: Option E
-    // 8: Correct Answer
-
-    // Basic validation: Must have at least a question and an answer column
-    if (fields.length < 9) {
-       // Only skip if the line is truly too short (ignoring empty trailing commas)
-       if(fields.length < 1 || !fields[0]) {
-         // Likely an empty line at end of file
-         continue; 
-       }
-    }
-
-    const questionText = fields[0];
-    const correctAnswerRaw = fields[8]; // Column 8 is answer
-
-    if (!questionText) {
-      // Skip empty lines
+    // Skip header row
+    if (lineNumber === 1) {
+      console.log('Skipping header line...');
       continue;
     }
 
-    // Extract options from columns 2-6
-    const options = getOptionsFromRow(fields);
+    // "Zadané otázky" CSV Structure:
+    // 0: Timestamp
+    // 1: Vaše ID
+    // 2: Prednáška
+    // 3: Otázka (Question Text)
+    // 4: Možnosti (Options - all in one field)
+    // 5: Správna odpoveď (Correct Answer)
+    // 6: Poznámka (Note)
+
+    if (fields.length < 6) {
+      // Skip lines that are too short
+      continue;
+    }
+
+    const questionText = fields[3]; // Column 3 is question
+    const optionsText = fields[4];   // Column 4 is options
+    const correctAnswerRaw = fields[5]; // Column 5 is correct answer
+    const note = fields[6];          // Column 6 is poznámka
+
+    if (!questionText || !optionsText) {
+      // Skip empty questions
+      continue;
+    }
+
+    // Filter by poznámka field - must be a pure number
+    if (!note || !isPureNumber(note)) {
+      skippedCount++;
+      continue;
+    }
+
+    // Parse options from single text field
+    const options = parseOptionsFromText(optionsText);
 
     if (options.length === 0) {
       console.log(`Line ${lineNumber}: Skipping - no options found for "${questionText.substring(0, 30)}..."`);

@@ -2,424 +2,383 @@
  * App Module - UI Interactions and Event Handlers
  */
 
-// DOM Elements
-let elements = {};
+import { loadQuestions } from './data.js';
+import { QuizEngine } from './quiz.js';
 
-/**
- * Initialize DOM element references
- */
-function initializeElements() {
-    elements = {
-        quizContainer: document.getElementById('quiz-container'),
-        resultsContainer: document.getElementById('results-container'),
-        loadingSpinner: document.getElementById('loading-spinner'),
-        questionText: document.getElementById('question-text'),
-        optionsContainer: document.getElementById('options-container'),
-        questionCounter: document.getElementById('question-counter'),
-        progressBar: document.getElementById('progress-bar'),
-        progressPercentage: document.getElementById('progress-percentage'),
-        prevBtn: document.getElementById('prev-btn'),
-        submitAnswerBtn: document.getElementById('submit-answer-btn'),
-        nextBtn: document.getElementById('next-btn'),
-        submitQuizBtn: document.getElementById('submit-quiz-btn'),
-        restartBtn: document.getElementById('restart-btn'),
-        totalQuestionsEl: document.getElementById('total-questions'),
-        correctAnswersEl: document.getElementById('correct-answers'),
-        wrongAnswersEl: document.getElementById('wrong-answers'),
-        scorePercentageEl: document.getElementById('score-percentage'),
-        wrongAnswersList: document.getElementById('wrong-answers-list'),
-        wrongQuestionsContainer: document.getElementById('wrong-questions-container')
-    };
-}
+class QuizUI {
+    constructor() {
+        this.quiz = new QuizEngine();
+        this.elements = {};
+        this.initializeElements();
+        this.setupEventListeners();
+    }
 
-/**
- * Show loading spinner
- */
-function showLoading() {
-    elements.loadingSpinner.style.display = 'block';
-    elements.quizContainer.style.display = 'none';
-    elements.resultsContainer.style.display = 'none';
-}
+    /**
+     * Initialize DOM element references
+     */
+    initializeElements() {
+        this.elements = {
+            quizContainer: document.getElementById('quiz-container'),
+            resultsContainer: document.getElementById('results-container'),
+            loadingSpinner: document.getElementById('loading-spinner'),
+            questionText: document.getElementById('question-text'),
+            optionsContainer: document.getElementById('options-container'),
+            questionCounter: document.getElementById('question-counter'),
+            progressBar: document.getElementById('progress-bar'),
+            progressPercentage: document.getElementById('progress-percentage'),
+            prevBtn: document.getElementById('prev-btn'),
+            submitAnswerBtn: document.getElementById('submit-answer-btn'),
+            nextBtn: document.getElementById('next-btn'),
+            submitQuizBtn: document.getElementById('submit-quiz-btn'),
+            restartBtn: document.getElementById('restart-btn'),
+            totalQuestionsEl: document.getElementById('total-questions'),
+            correctAnswersEl: document.getElementById('correct-answers'),
+            wrongAnswersEl: document.getElementById('wrong-answers'),
+            scorePercentageEl: document.getElementById('score-percentage'),
+            wrongAnswersList: document.getElementById('wrong-answers-list'),
+            wrongQuestionsContainer: document.getElementById('wrong-questions-container')
+        };
+    }
 
-/**
- * Hide loading spinner and show quiz
- */
-function showQuiz() {
-    elements.loadingSpinner.style.display = 'none';
-    elements.quizContainer.style.display = 'block';
-    elements.resultsContainer.style.display = 'none';
-}
+    /**
+     * Setup event listeners
+     */
+    setupEventListeners() {
+        this.elements.prevBtn.addEventListener('click', () => this.handlePreviousQuestion());
+        this.elements.submitAnswerBtn.addEventListener('click', () => this.handleSubmitAnswer());
+        this.elements.nextBtn.addEventListener('click', () => this.handleNextQuestion());
+        this.elements.submitQuizBtn.addEventListener('click', () => this.handleSubmitQuiz());
+        this.elements.restartBtn.addEventListener('click', () => this.handleRestartQuiz());
+    }
 
-/**
- * Show results section
- */
-function showResults() {
-    elements.loadingSpinner.style.display = 'none';
-    elements.quizContainer.style.display = 'none';
-    elements.resultsContainer.style.display = 'block';
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-}
+    /**
+     * Start the application
+     */
+    async start() {
+        try {
+            this.showLoading();
+            const questions = await loadQuestions();
 
-/**
- * Render current question
- */
-function renderQuestion() {
-    const question = getCurrentQuestion();
-    if (!question) return;
-
-    // Update question text
-    elements.questionText.textContent = question.question;
-
-    // Clear previous options
-    elements.optionsContainer.innerHTML = '';
-
-    // Check if feedback has been shown for this question
-    const feedbackShown = isFeedbackShown();
-
-    // Determine input type (radio or checkbox)
-    const inputType = question.isMultipleChoice ? 'checkbox' : 'radio';
-    const inputName = question.isMultipleChoice ? `question-${getCurrentQuestionIndex()}` : 'answer';
-
-    // Get previously saved answer
-    const savedAnswer = getUserAnswer();
-    const savedAnswers = savedAnswer ? (Array.isArray(savedAnswer) ? savedAnswer : [savedAnswer]) : [];
-
-    // Parse correct answers for feedback display
-    const correctAnswerIds = feedbackShown ? parseCorrectAnswers(question.correctAnswer) : [];
-
-    // Create option elements
-    question.options.forEach((option, index) => {
-        const optionId = `option-${index}`;
-
-        // Get option text (handle both object and string format)
-        const optionText = typeof option === 'object' ? option.text : option;
-
-        // Check if this option was previously selected
-        // Compare by originalLetter for objects, or by text for strings
-        const isChecked = savedAnswers.some(savedAns => {
-            if (typeof savedAns === 'object' && typeof option === 'object') {
-                return savedAns.originalLetter === option.originalLetter;
+            if (!questions || questions.length === 0) {
+                throw new Error('No questions loaded');
             }
-            return savedAns === option;
-        });
 
-        // Extract answer identifier for comparison (returns original letter)
-        const optionIdentifier = extractAnswerIdentifier(option);
-        const isCorrectAnswer = correctAnswerIds.includes(optionIdentifier);
+            this.quiz.initialize(questions);
+            this.showQuiz();
+            this.renderQuestion();
 
-        const optionDiv = document.createElement('div');
-        let className = 'option-item';
-
-        if (feedbackShown) {
-            // Show feedback
-            className += ' disabled';
-            if (isCorrectAnswer) {
-                className += ' correct';
-            } else if (isChecked) {
-                className += ' wrong';
-            }
-        } else if (isChecked) {
-            className += ' selected';
+            console.log('Quiz app initialized successfully');
+        } catch (error) {
+            console.error('Error starting app:', error);
+            this.elements.loadingSpinner.innerHTML = `
+                <div class="alert alert-danger" role="alert">
+                    <h4 class="alert-heading">Chyba pri načítaní!</h4>
+                    <p>Nepodarilo sa načítať otázky. Skontrolujte, či súbor questions.json existuje.</p>
+                    <hr>
+                    <p class="mb-0">Chyba: ${error.message}</p>
+                </div>
+            `;
         }
+    }
 
-        optionDiv.className = className;
+    showLoading() {
+        this.elements.loadingSpinner.style.display = 'block';
+        this.elements.quizContainer.style.display = 'none';
+        this.elements.resultsContainer.style.display = 'none';
+    }
 
-        const input = document.createElement('input');
-        input.type = inputType;
-        input.id = optionId;
-        input.name = inputName;
-        // Store the entire option object as JSON string, or the string itself
-        input.value = typeof option === 'object' ? JSON.stringify(option) : option;
-        input.checked = isChecked;
-        input.disabled = feedbackShown;
+    showQuiz() {
+        this.elements.loadingSpinner.style.display = 'none';
+        this.elements.quizContainer.style.display = 'block';
+        this.elements.resultsContainer.style.display = 'none';
+    }
 
-        const label = document.createElement('label');
-        label.htmlFor = optionId;
+    showResults() {
+        this.elements.loadingSpinner.style.display = 'none';
+        this.elements.quizContainer.style.display = 'none';
+        this.elements.resultsContainer.style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
-        // Display with position-based letter (a, b, c, d based on current position)
-        const displayLetter = String.fromCharCode(97 + index); // a, b, c, d
-        label.textContent = `${displayLetter}) ${optionText}`;
+    renderQuestion() {
+        const question = this.quiz.getCurrentQuestion();
+        if (!question) return;
 
-        // Add click event to the entire option div (only if feedback not shown)
-        if (!feedbackShown) {
-            optionDiv.addEventListener('click', (e) => {
-                if (e.target !== input) {
-                    input.click();
+        // Update question text
+        this.elements.questionText.textContent = question.question;
+
+        // Clear previous options
+        this.elements.optionsContainer.innerHTML = '';
+
+        const feedbackShown = this.quiz.isFeedbackShown();
+        const inputType = question.isMultipleChoice ? 'checkbox' : 'radio';
+        const inputName = question.isMultipleChoice ? `question-${this.quiz.getCurrentQuestionIndex()}` : 'answer';
+
+        const savedAnswer = this.quiz.getUserAnswer();
+        const savedAnswers = savedAnswer ? (Array.isArray(savedAnswer) ? savedAnswer : [savedAnswer]) : [];
+
+        // Create document fragment for better performance
+        const fragment = document.createDocumentFragment();
+
+        question.options.forEach((option, index) => {
+            const optionId = `option-${index}`;
+            const optionText = typeof option === 'object' ? option.text : option;
+
+            // Check if option was selected
+            const isChecked = savedAnswers.some(savedAns => {
+                if (typeof savedAns === 'object' && typeof option === 'object') {
+                    return savedAns.originalLetter === option.originalLetter;
                 }
+                return savedAns === option;
             });
 
-            // Add change event to input
-            input.addEventListener('change', handleAnswerSelection);
-        }
+            const isCorrectAnswer = this.quiz.checkOptionCorrectness(option, question.correctAnswer);
 
-        optionDiv.appendChild(input);
-        optionDiv.appendChild(label);
-        elements.optionsContainer.appendChild(optionDiv);
-    });
+            const optionDiv = document.createElement('div');
+            let className = 'option-item';
 
-    // Update question counter and progress
-    updateQuestionCounter();
-    updateProgressBar();
-
-    // Update navigation buttons
-    updateNavigationButtons();
-}
-
-/**
- * Handle answer selection
- */
-function handleAnswerSelection(event) {
-    const question = getCurrentQuestion();
-    const input = event.target;
-
-    // Update visual selection
-    const allOptions = elements.optionsContainer.querySelectorAll('.option-item');
-    allOptions.forEach(opt => opt.classList.remove('selected'));
-
-    if (question.isMultipleChoice) {
-        // For checkboxes, get all checked values
-        const checkedInputs = elements.optionsContainer.querySelectorAll('input:checked');
-        const selectedAnswers = Array.from(checkedInputs).map(inp => {
-            // Parse JSON string back to object, or return as is
-            try {
-                return JSON.parse(inp.value);
-            } catch {
-                return inp.value;
+            if (feedbackShown) {
+                className += ' disabled';
+                if (isCorrectAnswer) {
+                    className += ' correct';
+                } else if (isChecked) {
+                    className += ' wrong';
+                }
+            } else if (isChecked) {
+                className += ' selected';
             }
-        });
-        saveAnswer(selectedAnswers);
 
-        // Add selected class to checked options
-        checkedInputs.forEach(inp => {
-            inp.closest('.option-item').classList.add('selected');
-        });
-    } else {
-        // For radio buttons, get single value
-        let answerValue;
-        try {
-            answerValue = JSON.parse(input.value);
-        } catch {
-            answerValue = input.value;
-        }
-        saveAnswer(answerValue);
+            optionDiv.className = className;
 
-        // Add selected class to checked option
-        input.closest('.option-item').classList.add('selected');
+            const input = document.createElement('input');
+            input.type = inputType;
+            input.id = optionId;
+            input.name = inputName;
+            input.value = typeof option === 'object' ? JSON.stringify(option) : option;
+            input.checked = isChecked;
+            input.disabled = feedbackShown;
+
+            const label = document.createElement('label');
+            label.htmlFor = optionId;
+            const displayLetter = String.fromCharCode(97 + index); // a, b, c, d
+            label.textContent = `${displayLetter}) ${optionText}`;
+
+            if (!feedbackShown) {
+                optionDiv.addEventListener('click', (e) => {
+                    if (e.target !== input) {
+                        input.click();
+                    }
+                });
+                input.addEventListener('change', (e) => this.handleAnswerSelection(e));
+            }
+
+            optionDiv.appendChild(input);
+            optionDiv.appendChild(label);
+            fragment.appendChild(optionDiv);
+        });
+
+        this.elements.optionsContainer.appendChild(fragment);
+
+        this.updateQuestionCounter();
+        this.updateProgressBar();
+        this.updateNavigationButtons();
     }
 
-    // Show submit answer button
-    updateNavigationButtons();
-}
+    handleAnswerSelection(event) {
+        const question = this.quiz.getCurrentQuestion();
+        const input = event.target;
 
-/**
- * Update question counter display
- */
-function updateQuestionCounter() {
-    const current = getCurrentQuestionIndex() + 1;
-    const total = getTotalQuestions();
-    elements.questionCounter.textContent = `Otázka ${current} z ${total}`;
-}
+        // Update visual selection
+        const allOptions = this.elements.optionsContainer.querySelectorAll('.option-item');
+        allOptions.forEach(opt => opt.classList.remove('selected'));
 
-/**
- * Update progress bar
- */
-function updateProgressBar() {
-    const percentage = getProgressPercentage();
-    elements.progressBar.style.width = `${percentage}%`;
-    elements.progressPercentage.textContent = `${percentage}%`;
-}
+        if (question.isMultipleChoice) {
+            const checkedInputs = this.elements.optionsContainer.querySelectorAll('input:checked');
+            const selectedAnswers = Array.from(checkedInputs).map(inp => {
+                try {
+                    return JSON.parse(inp.value);
+                } catch {
+                    return inp.value;
+                }
+            });
+            this.quiz.saveAnswer(selectedAnswers);
 
-/**
- * Update navigation buttons state
- */
-function updateNavigationButtons() {
-    // Previous button - disabled if first question and feedback not shown
-    elements.prevBtn.disabled = isFirstQuestion() && !isFeedbackShown();
-
-    const userAnswer = getUserAnswer();
-    const hasAnswer = userAnswer !== null && (Array.isArray(userAnswer) ? userAnswer.length > 0 : true);
-    const feedbackShown = isFeedbackShown();
-
-    if (feedbackShown) {
-        // Feedback has been shown, show Next or Submit Quiz button
-        elements.submitAnswerBtn.style.display = 'none';
-
-        if (isLastQuestion()) {
-            elements.nextBtn.style.display = 'none';
-            elements.submitQuizBtn.style.display = 'inline-block';
+            checkedInputs.forEach(inp => {
+                inp.closest('.option-item').classList.add('selected');
+            });
         } else {
-            elements.nextBtn.style.display = 'inline-block';
-            elements.submitQuizBtn.style.display = 'none';
+            let answerValue;
+            try {
+                answerValue = JSON.parse(input.value);
+            } catch {
+                answerValue = input.value;
+            }
+            this.quiz.saveAnswer(answerValue);
+            input.closest('.option-item').classList.add('selected');
         }
-    } else {
-        // Feedback not shown yet
-        elements.nextBtn.style.display = 'none';
-        elements.submitQuizBtn.style.display = 'none';
 
-        if (hasAnswer) {
-            elements.submitAnswerBtn.style.display = 'inline-block';
+        this.updateNavigationButtons();
+    }
+
+    updateQuestionCounter() {
+        const current = this.quiz.getCurrentQuestionIndex() + 1;
+        const total = this.quiz.getTotalQuestions();
+        this.elements.questionCounter.textContent = `Otázka ${current} z ${total}`;
+    }
+
+    updateProgressBar() {
+        const total = this.quiz.getTotalQuestions();
+        if (total === 0) return;
+        const percentage = Math.round(((this.quiz.getCurrentQuestionIndex() + 1) / total) * 100);
+        this.elements.progressBar.style.width = `${percentage}%`;
+        this.elements.progressPercentage.textContent = `${percentage}%`;
+    }
+
+    updateNavigationButtons() {
+        this.elements.prevBtn.disabled = this.quiz.isFirstQuestion() && !this.quiz.isFeedbackShown();
+
+        const userAnswer = this.quiz.getUserAnswer();
+        const hasAnswer = userAnswer !== null && (Array.isArray(userAnswer) ? userAnswer.length > 0 : true);
+        const feedbackShown = this.quiz.isFeedbackShown();
+
+        if (feedbackShown) {
+            this.elements.submitAnswerBtn.style.display = 'none';
+            if (this.quiz.isLastQuestion()) {
+                this.elements.nextBtn.style.display = 'none';
+                this.elements.submitQuizBtn.style.display = 'inline-block';
+            } else {
+                this.elements.nextBtn.style.display = 'inline-block';
+                this.elements.submitQuizBtn.style.display = 'none';
+            }
         } else {
-            elements.submitAnswerBtn.style.display = 'none';
+            this.elements.nextBtn.style.display = 'none';
+            this.elements.submitQuizBtn.style.display = 'none';
+            this.elements.submitAnswerBtn.style.display = hasAnswer ? 'inline-block' : 'none';
         }
     }
-}
 
-/**
- * Handle submit answer button click
- */
-function handleSubmitAnswer() {
-    // Mark feedback as shown for this question
-    markFeedbackShown();
-
-    // Re-render question to show feedback
-    renderQuestion();
-}
-
-/**
- * Handle next button click
- */
-function handleNextQuestion() {
-    if (goToNextQuestion()) {
-        renderQuestion();
+    handleSubmitAnswer() {
+        this.quiz.markFeedbackShown();
+        this.renderQuestion();
     }
-}
 
-/**
- * Handle previous button click
- */
-function handlePreviousQuestion() {
-    if (goToPreviousQuestion()) {
-        renderQuestion();
+    handleNextQuestion() {
+        if (this.quiz.goToNextQuestion()) {
+            this.renderQuestion();
+        }
     }
-}
 
-/**
- * Handle submit quiz
- */
-function handleSubmitQuiz() {
-    // Calculate results
-    const results = calculateResults();
+    handlePreviousQuestion() {
+        if (this.quiz.goToPreviousQuestion()) {
+            this.renderQuestion();
+        }
+    }
 
-    // Display results
-    displayResults(results);
-}
+    handleSubmitQuiz() {
+        const results = this.quiz.calculateResults();
+        this.displayResults(results);
+    }
 
-/**
- * Display quiz results
- */
-function displayResults(results) {
-    elements.totalQuestionsEl.textContent = results.totalQuestions;
-    elements.correctAnswersEl.textContent = results.correctAnswers;
-    elements.wrongAnswersEl.textContent = results.wrongAnswers;
-    elements.scorePercentageEl.textContent = `${results.percentage}%`;
+    /**
+     * Format answer to show letter(s) with corresponding text
+     * E.g., "b)" with options -> "b) LinkedIn"
+     * E.g., "a), b)" with options -> "a) Option A, b) Option B"
+     */
+    formatAnswerWithText(answerLetters, options) {
+        if (!answerLetters) return 'Nezodpovedané';
 
-    // Display wrong answers if any
-    if (results.wrongQuestions.length > 0) {
-        elements.wrongAnswersList.style.display = 'block';
-        elements.wrongQuestionsContainer.innerHTML = '';
+        // Parse letters from string like "b)" or "a), b)"
+        const letters = answerLetters.match(/[a-e]/gi) || [];
 
-        results.wrongQuestions.forEach((wrongQ, index) => {
-            const wrongDiv = document.createElement('div');
-            wrongDiv.className = 'wrong-question-item';
+        const formatted = letters.map(letter => {
+            const lowerLetter = letter.toLowerCase();
 
-            const questionTitle = document.createElement('div');
-            questionTitle.className = 'question-title';
-            questionTitle.textContent = `${index + 1}. ${wrongQ.question}`;
+            // Find matching option by originalLetter
+            const option = options.find(opt => opt.originalLetter === lowerLetter);
 
-            const answerInfo = document.createElement('div');
-            answerInfo.className = 'answer-info';
-
-            const yourAnswer = document.createElement('div');
-            yourAnswer.innerHTML = `<strong>Vaša odpoveď:</strong> <span class="your-answer">${wrongQ.userAnswer || 'Nezodpovedané'}</span>`;
-
-            const correctAnswer = document.createElement('div');
-            correctAnswer.innerHTML = `<strong>Správna odpoveď:</strong> <span class="correct-answer">${wrongQ.correctAnswer}</span>`;
-
-            answerInfo.appendChild(yourAnswer);
-            answerInfo.appendChild(correctAnswer);
-
-            wrongDiv.appendChild(questionTitle);
-            wrongDiv.appendChild(answerInfo);
-
-            elements.wrongQuestionsContainer.appendChild(wrongDiv);
+            if (option) {
+                return `${lowerLetter}) ${option.text}`;
+            }
+            return `${lowerLetter})`;
         });
-    } else {
-        elements.wrongAnswersList.style.display = 'none';
+
+        return formatted.join(', ');
     }
 
-    // Show results section
-    showResults();
-}
+    displayResults(results) {
+        this.elements.totalQuestionsEl.textContent = results.totalQuestions;
+        this.elements.correctAnswersEl.textContent = results.correctAnswers;
+        this.elements.wrongAnswersEl.textContent = results.wrongAnswers;
+        this.elements.scorePercentageEl.textContent = `${results.percentage}%`;
 
-/**
- * Handle restart quiz
- */
-function handleRestartQuiz() {
-    // Reload questions and reinitialize
-    const questions = getQuestions();
-    initializeQuiz(questions);
+        if (results.wrongQuestions.length > 0) {
+            this.elements.wrongAnswersList.style.display = 'block';
+            this.elements.wrongQuestionsContainer.innerHTML = '';
 
-    // Show quiz and render first question
-    showQuiz();
-    renderQuestion();
-}
+            const fragment = document.createDocumentFragment();
 
-/**
- * Setup event listeners
- */
-function setupEventListeners() {
-    elements.prevBtn.addEventListener('click', handlePreviousQuestion);
-    elements.submitAnswerBtn.addEventListener('click', handleSubmitAnswer);
-    elements.nextBtn.addEventListener('click', handleNextQuestion);
-    elements.submitQuizBtn.addEventListener('click', handleSubmitQuiz);
-    elements.restartBtn.addEventListener('click', handleRestartQuiz);
-}
+            results.wrongQuestions.forEach((wrongQ, index) => {
+                const wrongDiv = document.createElement('div');
+                wrongDiv.className = 'wrong-question-item';
 
-/**
- * Initialize and start the quiz application
- */
-async function startApp() {
-    try {
-        // Initialize DOM elements
-        initializeElements();
+                const questionTitle = document.createElement('div');
+                questionTitle.className = 'question-title';
+                questionTitle.textContent = `${index + 1}. ${wrongQ.question}`;
 
-        // Show loading
-        showLoading();
+                const answerInfo = document.createElement('div');
+                answerInfo.className = 'answer-info';
 
-        // Load questions from JSON
-        const questions = await loadQuestions();
+                const yourAnswer = document.createElement('div');
+                yourAnswer.innerHTML = `<strong>Vaša odpoveď:</strong> <span class="your-answer">${wrongQ.userAnswer || 'Nezodpovedané'}</span>`;
 
-        if (!questions || questions.length === 0) {
-            throw new Error('No questions loaded');
+                // Format correct answer with text
+                const correctAnswerDisplay = this.formatAnswerWithText(wrongQ.correctAnswer, wrongQ.options);
+
+                const correctAnswer = document.createElement('div');
+                correctAnswer.innerHTML = `<strong>Správna odpoveď:</strong> <span class="correct-answer">${correctAnswerDisplay}</span>`;
+
+                answerInfo.appendChild(yourAnswer);
+                answerInfo.appendChild(correctAnswer);
+
+                wrongDiv.appendChild(questionTitle);
+                wrongDiv.appendChild(answerInfo);
+
+                fragment.appendChild(wrongDiv);
+            });
+
+            this.elements.wrongQuestionsContainer.appendChild(fragment);
+        } else {
+            this.elements.wrongAnswersList.style.display = 'none';
         }
 
-        // Initialize quiz with shuffled questions
-        initializeQuiz(questions);
+        this.showResults();
+    }
 
-        // Setup event listeners
-        setupEventListeners();
+    handleRestartQuiz() {
+        // Re-initialize with same questions but reshuffled
+        // Or we could reload questions, but using existing loaded questions is faster
+        // The quiz engine initialize method reshuffles
+        this.quiz.initialize(this.quiz.questions.map(q => {
+            // Restore original options if we have them, or just use current options (which are shuffled)
+            // Ideally we should have kept the original clean data.
+            // But QuizEngine.initialize expects questions array.
+            // Let's rely on the fact that QuizEngine handles shuffling.
+            // However, we need to pass "clean" questions or handle re-shuffling correctly.
+            // The current implementation of QuizEngine._shuffleOptions takes question.options.
+            // If we pass already shuffled options, it just reshuffles them again, which is fine.
+            // But we need to make sure we don't lose any data.
+            return q;
+        }));
 
-        // Show quiz and render first question
-        showQuiz();
-        renderQuestion();
-
-        console.log('Quiz app initialized successfully');
-    } catch (error) {
-        console.error('Error starting app:', error);
-        elements.loadingSpinner.innerHTML = `
-            <div class="alert alert-danger" role="alert">
-                <h4 class="alert-heading">Chyba pri načítaní!</h4>
-                <p>Nepodarilo sa načítať otázky. Skontrolujte, či súbor questions.json existuje.</p>
-                <hr>
-                <p class="mb-0">Chyba: ${error.message}</p>
-            </div>
-        `;
+        this.showQuiz();
+        this.renderQuestion();
     }
 }
 
 // Start the app when DOM is loaded
+const app = new QuizUI();
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', startApp);
+    document.addEventListener('DOMContentLoaded', () => app.start());
 } else {
-    startApp();
+    app.start();
 }
